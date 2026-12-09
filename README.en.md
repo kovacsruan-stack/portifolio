@@ -40,6 +40,8 @@ Product requirements, architecture decisions, code review, technical validation,
 
 - [Documentation index](./docs/README.en.md)
 - [Repository catalog](./docs/REPOSITORY_CATALOG.en.md)
+- [Current organization audit](./docs/REPOSITORY_ORGANIZATION_AUDIT_2026-12-09.md)
+- [Repository structure standard](./docs/REPOSITORY_STRUCTURE_STANDARD.md)
 - [Repository structure audit and reorganization progress](./docs/REORGANIZATION_AUDIT.md)
 
 - [Case studies](docs/CASE_STUDIES.md)
