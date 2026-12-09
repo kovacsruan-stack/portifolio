@@ -22,9 +22,9 @@ A reorganização física está em **8% da etapa estrutural** (1 de 13 repositó
 
 | Repositório | Arquivos | Diretórios | Estrutura principal observada | Prioridade |
 |---|---:|---:|---|---|
-| `portifolio` | 29 | 7 | `docs/`, `projects/`, `.github/` | Baixa; índice central |
+| `portifolio` | 34 | 8 | `docs/`, `projects/`, `.github/` | Baixa; índice central |
 | `kovian-finance` | 445 | 189 | `backend/`, `frontend/`, `src/`, `docs/`, `scripts/`, `config/` | Alta; revisar fronteiras entre aplicações |
-| `kovian-fitness` | 1.767 | 313 | `src/`, `backend/`, `frontend/`, `config/`, `docker/`, `scripts/`, `docs/` | Alta; grande volume e README duplicado por caixa |
+| `kovian-fitness` | 1.769 | 314 | `src/`, `backend/`, `frontend/`, `config/`, `docker/`, `scripts/`, `docs/` | Alta; grande volume e README duplicado por caixa |
 | `kovi-ai` | 546 | 100 | `app/`, `artifacts/`, `backend/`, `frontend/`, `src/`, `supabase/`, `tests/` | Alta; validar sobreposição de camadas |
 | `kovian` | 436 | 100 | `apps/`, `packages/`, `products/`, `runtime/`, `integrations/`, `contracts/`, `tests/` | Alta; manter como candidato a control plane |
 | `rotina-magica` | 92 | 22 | `src/`, `server/`, `public/`, `scripts/`, `data/`, `tts-kokoro/` | Alta; privacidade infantil e separação frontend/backend |
@@ -32,7 +32,7 @@ A reorganização física está em **8% da etapa estrutural** (1 de 13 repositó
 | `jarvis` | 351 | 61 | `core/`, `bridge/`, `desktop/`, `src/`, `test/`, `config/`, `scripts/` | Média; preservar limites de segurança da bridge |
 | `tiktok-shop-app` | 238 | 18 | `src/`, `server/`, `api/`, `public/`, `tests/`, `e2e/`, `scripts/` | Média; revisar divisão server/API |
 | `kovian-google-studio` | 175 | 27 | `apps/`, `products/`, `integrations/`, `contracts/`, `tests/`, `docs/` | Baixa; candidato a snapshot legado |
-| `projetos-google-studio` | 36 | 12 | `src/`, `server/`, `db/`, `data/`, `.aistudio/` | Baixa; confirmar implantação antes de arquivar |
+| `projetos-google-studio` | 38 | 14 | `src/`, `server/`, `db/`, `data/`, `.aistudio/` | Baixa; confirmar implantação antes de arquivar |
 | `Treinador_Ruan_IA` | 29 | 3 | Documentação e configuração mínima | Média; validar se o código-fonte está em outro local |
 | `lili-personalizados` | 19 | 1 | Site estático com `index.html`, `script.js`, `styles.css`, `assets/` | Baixa; estrutura simples e adequada ao porte |
 
@@ -99,3 +99,14 @@ A reorganização física está em **8% da etapa estrutural** (1 de 13 repositó
 ## Limites desta auditoria
 
 Esta revisão inspecionou nomes e contagens da árvore Git. Ela não comprova que todos os imports, scripts, dependências, workflows, deploys ou testes estejam corretos. Cada mudança estrutural deve ser seguida por validação do projeto afetado.
+
+
+## Atualização de execução — organização documental do portfólio
+
+- Criados `docs/README.md` e `docs/README.en.md` como índices bilíngues da documentação, agrupando os arquivos por finalidade sem mover documentos ou alterar caminhos existentes.
+- Corrigido o link quebrado do catálogo/auditoria no `README.md`.
+- Adicionados links para o índice documental nos três READMEs de entrada (`README.md`, `README.pt-BR.md`, `README.en.md`).
+- Atualizado o diagrama de estrutura do README principal para refletir os READMEs multilíngues, a pasta `projects/`, o índice de documentação e os workflows existentes.
+- Commits: índices `8d6fdaa069e668fd72b58d94dc85389e9180592d` e `4e7e6c4b69754612bf43cc94d099f12b5c62b034`; README principal `2669fd79fa51b74d210dddbd97d55dfdfed0059e`; README inglês `1594ba00d937631bc153feee9ac56380485fd668`; README português `683f949b3a9b5b5edf2a4b56370fe9a59325db47`.
+- Inventário atualizado pela árvore Git recursiva da branch `main`; as 13 árvores foram retornadas sem truncamento. Contagens da tabela representam arquivos e diretórios versionados, não incluem conteúdo de submódulos ou objetos históricos.
+- Nenhum diretório de código foi movido. A reescrita de histórico dos três arquivos sensíveis permanece **em espera**, sem execução.
