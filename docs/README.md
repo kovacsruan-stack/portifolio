@@ -45,3 +45,7 @@ Este diretório reúne a documentação de apresentação profissional, arquitet
 
 - [Português (Brasil)](README.md)
 - [English](README.en.md)
+
+## Instruções para agentes e colaboradores
+
+Antes de alterar código, documentação ou infraestrutura, leia as [instruções do repositório](../AGENTS.md). Elas definem comandos de referência, limites de segurança, regras para arquivos gerados, critérios de validação e cuidados para mudanças estruturais.
