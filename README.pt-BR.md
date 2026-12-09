@@ -49,6 +49,7 @@
 ## 🧭 Navegação rápida
 
 - [Catálogo de repositórios](./docs/REPOSITORY_CATALOG.md)
+- [Auditoria estrutural e progresso da reorganização](./docs/REORGANIZATION_AUDIT.md)
 
 - [Projetos principais](#-projetos-principais)
 - [Como os projetos se conectam](#-como-os-projetos-se-conectam)
