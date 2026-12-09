@@ -1,3 +1,5 @@
+> **Auditoria atualizada:** para o inventário vigente, contagem de arquivos, diretórios, duplicatas e decisões de limpeza, consulte [REPOSITORY_ORGANIZATION_AUDIT_2026-12-09.md](REPOSITORY_ORGANIZATION_AUDIT_2026-12-09.md). As contagens históricas abaixo registram etapas anteriores e não devem ser usadas como fotografia atual.
+
 # Auditoria de estrutura e plano de reorganização
 
 Revisão estrutural da conta `kovacsruan-stack`. Inventário obtido por árvore Git recursiva da branch `main` dos 13 repositórios; todas as respostas vieram completas, sem truncamento.
