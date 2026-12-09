@@ -62,7 +62,7 @@
 
 ## Prontidão para publicação
 
-Consulte [docs/PUBLICATION_READINESS.md](docs/PUBLICATION_READINESS.md) para inventário, riscos identificados e critérios de liberação pública.
+Consulte [docs/PUBLICATION_CHECKLIST.md](docs/PUBLICATION_CHECKLIST.md) para os critérios gerais de revisão antes de publicar projetos.
 
 ## Acesso aos projetos
 
