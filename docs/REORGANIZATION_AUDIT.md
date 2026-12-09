@@ -110,3 +110,24 @@ Esta revisão inspecionou nomes e contagens da árvore Git. Ela não comprova qu
 - Commits: índices `8d6fdaa069e668fd72b58d94dc85389e9180592d` e `4e7e6c4b69754612bf43cc94d099f12b5c62b034`; README principal `2669fd79fa51b74d210dddbd97d55dfdfed0059e`; README inglês `1594ba00d937631bc153feee9ac56380485fd668`; README português `683f949b3a9b5b5edf2a4b56370fe9a59325db47`.
 - Inventário atualizado pela árvore Git recursiva da branch `main`; as 13 árvores foram retornadas sem truncamento. Contagens da tabela representam arquivos e diretórios versionados, não incluem conteúdo de submódulos ou objetos históricos.
 - Nenhum diretório de código foi movido. A reescrita de histórico dos três arquivos sensíveis permanece **em espera**, sem execução.
+
+
+## Atualização de execução — índices de documentação nos produtos
+
+A navegação documental foi organizada em três repositórios prioritários, sem movimentar arquivos-fonte ou alterar contratos:
+
+| Repositório | Índices criados | READMEs atualizados |
+|---|---|---|
+| `kovian-fitness` | `docs/README.md`, `docs/README.en.md` | PT, EN e README principal |
+| `kovian-finance` | `docs/README.md`, `docs/README.en.md` | PT, EN e README principal |
+| `kovi-ai` | `docs/README.md`, `docs/README.en.md` | PT, EN e README principal |
+| `portifolio` | `docs/README.md`, `docs/README.en.md` | PT, EN e README principal |
+
+Os índices agrupam documentação existente por arquitetura/domínio, dados e integrações, IA, segurança, qualidade/operação, roadmap e decisões. Os arquivos mantêm seus caminhos originais para evitar quebrar referências.
+
+Commits de criação dos índices:
+- Fitness: `67b712f1813101d5c087ac801b54c7ba9d5375fd`, `95409f8f6ad23b06dac9f8fc9f1c824f113e2885`.
+- Finance: `efa0667a08a9727336a1625c41705fb83d3d4841`, `0d7b02e9e6dccf538eb6fb254c3a1c133cf06389`.
+- KOVI AI: `c6e2476b026065a3189495f69cf9c5345027975b`, `21b9674fe09ac857edb46962d451e0927fef5da9`.
+
+Os três READMEs de cada repositório também receberam links para os índices bilíngues. Esta etapa organiza a navegação, mas **não equivale à reorganização física dos diretórios de código**. Movimentações de backend/frontend, módulos, dados ou artefatos continuam condicionadas ao mapeamento de dependências e à validação de build/testes.
