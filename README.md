@@ -1,3 +1,5 @@
+> Languages / Idiomas: [Português (Brasil)](README.pt-BR.md) · [English](README.en.md)
+
 # Ruan Kovacs — Portfólio de Desenvolvimento de Software
 
 <p align="center">
