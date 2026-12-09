@@ -1,0 +1,111 @@
+# Auditoria de organização dos 13 repositórios — 2026-12-09
+
+> Este relatório substitui contagens antigas não recalculadas. Os números são da árvore recursiva da branch main, coletada em 2026-12-09; representam arquivos e diretórios versionados, não objetos do histórico Git.
+
+## Resumo executivo
+
+- 13 repositórios inventariados; todas as árvores retornaram completas, sem truncamento.
+- 5.940 arquivos e 878 diretórios versionados no conjunto.
+- Os 13 repositórios possuem três READMEs de entrada (principal, PT-BR e EN).
+- Todos possuem índice documental em docs/README.md.
+- Nove repositórios receberam AGENTS.md específico nesta etapa; os outros quatro já tinham instruções.
+- Nenhum diretório de código foi movido nesta etapa. Remoções dependem de rastreamento de referências em runtime, build, testes e deploy.
+
+## Inventário atual
+
+| Repositório | Arquivos | Diretórios | Docs | Estrutura principal |
+|---|---:|---:|---:|---|
+| portifolio | 34 | 8 | 22 | docs/, projects/, .github/ |
+| kovian-fitness | 1.771 | 314 | 79 | src/, backend/, frontend/, config/, docker/, scripts/ |
+| kovi-ai | 548 | 100 | 88 | app/, artifacts/, backend/, frontend/, src/, supabase/, tests/ |
+| kovian-finance | 447 | 189 | 45 | backend/, frontend/, kovian-gestao/, src/, docs/ |
+| kovian | 438 | 100 | 76 | apps/, packages/, products/, runtime/, integrations/, contracts/, tests/ |
+| rotina-magica | 94 | 23 | 2 | src/, server/, public/, scripts/, data/, tts-kokoro/ |
+| treinador-ruan-business | 363 | 105 | 54 | src/, prisma/, public/, infra/, scripts/, test/ |
+| jarvis | 353 | 61 | 41 | core/, bridge/, desktop/, src/, test/, config/ |
+| tiktok-shop-app | 239 | 18 | 36 | src/, server/, api/, public/, tests/, e2e/, scripts/ |
+| kovian-google-studio | 177 | 27 | 54 | apps/, products/, integrations/, contracts/, tests/, docs/ |
+| projetos-google-studio | 40 | 15 | 2 | src/, server/, db/, data/, .aistudio/ |
+| Treinador_Ruan_IA | 31 | 3 | 24 | Documentação e configuração mínima |
+| lili-personalizados | 21 | 2 | 2 | Site estático |
+
+## Instruções adicionadas
+
+Nove repositórios receberam AGENTS.md na raiz:
+- kovian
+- portifolio
+- rotina-magica
+- projetos-google-studio
+- kovian-google-studio
+- Treinador_Ruan_IA
+- treinador-ruan-business
+- jarvis
+- lili-personalizados
+
+Os índices de documentação dos 13 projetos foram conectados às instruções AGENTS.md existentes ou recém-criadas.
+
+## Duplicatas binárias identificadas
+
+A auditoria comparou hashes Git dos blobs. Hash idêntico prova conteúdo idêntico, mas não prova que um caminho seja dispensável.
+
+| Repositório | Grupo de arquivos idênticos | Interpretação | Decisão |
+|---|---|---|---|
+| kovian-fitness | frontend/public/locales/{en,pt-BR}/*.json e frontend/src/locales/{en,pt-BR}/*.json | Traduções podem atender runtime ou estratégias de carregamento diferentes | Preservar até rastrear imports e configuração i18n |
+| kovian-fitness | SVGs de ícone/PWA em public e recursos estáticos Java | Podem ser consumidos por PWA, frontend e backend | Preservar até validar manifests e referências |
+| kovi-ai | app/app/* e public/app/assets/* | Bundles de distribuição espelhados | Não remover sem identificar deploy e origem do build |
+| kovi-ai | artifacts/typecheck-*.txt | Relatórios de validação repetidos | Candidato a consolidação após verificar CI e handoff |
+| kovi-ai | ícones em frontend/public e public/app | Possíveis aplicações distintas | Preservar até mapear cada aplicação |
+| kovian-finance | ícones no frontend e recursos estáticos do backend | Podem servir a shells distintos | Preservar até mapear HTML e manifests |
+| kovian | kovian-logo.jpg e logo.jpg em public/src/assets | Duplicação de branding | Candidato a unificar após rastrear referências |
+| rotina-magica | mídia em .aistudio/.tempmediaStorage e asset público | Cópia temporária do AI Studio | Candidato a limpeza, mas verificar estado de sessão |
+| kovian-google-studio | package.json e vite.config.ts na raiz e em apps/web | Configurações idênticas em dois níveis | Preservar até entender workspace e deploy |
+| treinador-ruan-business | ruan-hero-arms-crossed.png e ruan-portrait.png | Mesma imagem com nomes distintos | Candidato a alias/unificação após mapear referências |
+
+### Limpeza aplicada
+
+Nenhum desses grupos foi apagado nesta etapa. As referências não puderam ser comprovadas de forma abrangente pela inspeção da árvore e busca disponível. Remover apenas por hash seria arriscado.
+
+A duplicidade histórica README.md/readme.md do KOVIAN Fitness já foi tratada anteriormente: o conteúdo legado foi preservado em docs/archive e a cópia em minúsculas foi removida da raiz.
+
+## Decisões entre repositórios
+
+1. kovian e kovian-google-studio não devem ser fundidos por semelhança de nome. O primeiro contém aplicação e componentes; o segundo mantém especificações, contratos e registros do ecossistema.
+2. rotina-magica e projetos-google-studio são repositórios separados com históricos e estados próprios. Comparar funcionalidades, persistência, autenticação, migrations e deploy antes de consolidar.
+3. Treinador_Ruan_IA é uma base de especificação; treinador-ruan-business é a aplicação operacional.
+4. portifolio é o catálogo central; não copiar os diretórios de código dos produtos para ele.
+
+## Próxima rodada de redução de duplicatas
+
+1. Gerar mapa de referências para cada arquivo candidato: imports, HTML, CSS, manifests, scripts, CI, Docker e deploy.
+2. Identificar caminho canônico por aplicação e ambiente.
+3. Atualizar referências em um único commit lógico.
+4. Executar testes, lint, build e smoke tests aplicáveis.
+5. Remover apenas caminhos comprovadamente sem consumidores.
+6. Classificar relatórios temporários como artefatos de CI, evidências históricas ou arquivos regeneráveis.
+7. Registrar caminho removido, evidência, commit e validações.
+
+## Padrão de organização
+
+- Código-fonte em diretórios de aplicação/domínio reconhecidos pela stack.
+- Documentação em docs/, agrupada por tema quando o volume justificar.
+- Decisões arquiteturais em ADRs; evidências de QA com data e ambiente.
+- Testes próximos ao domínio ou na pasta adotada pelo projeto.
+- Artefatos gerados fora do repositório quando reproduzíveis.
+- Dados reais, exports, logs e segredos fora do Git.
+- Não criar pastas vazias ou mover código apenas para uniformizar a árvore.
+
+## Critérios de encerramento
+
+- Todos os candidatos a duplicação têm decisão documentada.
+- Links, imports, scripts, workflows e manifests estão válidos.
+- Testes e builds relevantes possuem evidência.
+- READMEs e status refletem o estado real.
+- Riscos de privacidade e histórico foram revisados.
+- Cada repositório tem caminho de entrada claro para recrutadores e colaboradores.
+
+## Referências
+
+- [Padrão de estrutura de repositórios](REPOSITORY_STRUCTURE_STANDARD.md)
+- [Catálogo de repositórios](REPOSITORY_CATALOG.md)
+- [Índice geral](README.md)
+- [Instruções do portfólio](../AGENTS.md)
