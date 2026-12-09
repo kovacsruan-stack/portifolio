@@ -52,3 +52,4 @@ Este diretório reúne a documentação de apresentação profissional, arquitet
 
 Antes de alterar código, documentação ou infraestrutura, leia as [instruções do repositório](../AGENTS.md). Elas definem comandos de referência, limites de segurança, regras para arquivos gerados, critérios de validação e cuidados para mudanças estruturais.
 - [Mapa da estrutura do repositório](REPOSITORY_MAP.md) — diretórios, responsabilidades e cuidados de manutenção.
+- [Registro de duplicatas e limpeza](DUPLICATE_CLEANUP_REGISTER.md) — caminhos idênticos confirmados, riscos e decisões de preservação.
