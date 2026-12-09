@@ -7,6 +7,7 @@ Este diretório reúne a documentação de apresentação profissional, arquitet
 - [Estudos de caso](CASE_STUDIES.md) — problema, decisões, implementação e validação.
 - [Catálogo de repositórios](REPOSITORY_CATALOG.md) — papel e relação entre os repositórios da conta.
 - [Auditoria de organização atual](REPOSITORY_ORGANIZATION_AUDIT_2026-12-09.md) — inventário, duplicatas e plano de limpeza.
+- [Auditoria de exposição de segredos](SECRET_EXPOSURE_AUDIT_2026-12-09.md) — varredura da branch atual, correções em exemplos de ambiente e riscos residuais.
 - [Padrão de estrutura](REPOSITORY_STRUCTURE_STANDARD.md) — convenções de pastas, documentação, arquivos gerados e deduplicação segura.
 - [Status dos projetos](PROJECT_STATUS.md) — estágio real de implementação e infraestrutura.
 - [Links de demonstração](DEMO_LINKS.md) — ambientes e demonstrações disponíveis.
