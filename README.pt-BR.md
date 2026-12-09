@@ -48,6 +48,8 @@
 
 ## 🧭 Navegação rápida
 
+- [Catálogo de repositórios](./docs/REPOSITORY_CATALOG.md)
+
 - [Projetos principais](#-projetos-principais)
 - [Como os projetos se conectam](#-como-os-projetos-se-conectam)
 - [Estudos de caso](./docs/CASE_STUDIES.md)

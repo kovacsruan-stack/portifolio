@@ -38,6 +38,8 @@ Product requirements, architecture decisions, code review, technical validation,
 
 ## Portfolio documentation
 
+- [Repository catalog](./docs/REPOSITORY_CATALOG.en.md)
+
 - [Case studies](docs/CASE_STUDIES.md)
 - [Recruiter guide](docs/RECRUITER_GUIDE.md)
 - [Project status](docs/PROJECT_STATUS.md)
