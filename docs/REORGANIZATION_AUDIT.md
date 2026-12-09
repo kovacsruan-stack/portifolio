@@ -10,13 +10,13 @@ O percentual geral usa cinco etapas de mesmo peso, para evitar misturar document
 |---|---|---:|
 | Inventário dos 13 repositórios | Concluído | 100% |
 | Catálogo, documentação bilíngue e critérios de organização | Concluído | 100% |
-| Reorganização física segura por repositório | Não iniciada | 0% |
-| Validação após mudanças (build, lint, testes e CI) | Não iniciada nesta fase | 0% |
+| Reorganização física segura por repositório | Iniciada: 1 de 13 repositórios recebeu uma limpeza reversível de documentação | 8% |
+| Validação após mudanças (build, lint, testes e CI) | Em andamento; CI do Fitness ainda executando | 0% concluído |
 | Revisão final de segurança, histórico e publicação | Pendente | 0% |
 
-**Progresso global estimado: 40%.** É um indicador de etapas, não uma certificação de qualidade ou prontidão para produção.
+**Progresso global estimado: 42%.** É um indicador de etapas, não uma certificação de qualidade ou prontidão para produção.
 
-A reorganização física permanece em **0%** até que mudanças reais de estrutura sejam aplicadas e verificadas. Nenhum diretório foi movido ou removido nesta auditoria.
+A reorganização física está em **8% da etapa estrutural** (1 de 13 repositórios com uma mudança segura aplicada). Nenhum diretório de código foi movido; a primeira alteração removeu uma duplicidade documental e preservou o conteúdo no arquivo histórico.
 
 ## Inventário estrutural
 
@@ -40,9 +40,9 @@ A reorganização física permanece em **0%** até que mudanças reais de estrut
 
 ### 1. KOVIAN Fitness
 
-- Existem `README.md` e `readme.md` com conteúdos diferentes.
-- O README em minúsculas descreve uma estrutura e ferramentas que divergem do README canônico atual (inclui referências antigas a CI e funcionalidades).
-- Ação recomendada: consolidar informações úteis no README canônico e remover o duplicado somente depois de conferir referências e histórico.
+- A raiz tinha `README.md` e `readme.md` com conteúdos diferentes. A cópia em minúsculas foi movida para `docs/archive/README_LEGACY.md`, preservando o texto, e removida da raiz no commit `8ac776551f89b1a498a2404ee4ad3bbdd9f53660`.
+- A árvore foi verificada após a alteração: o arquivo duplicado não está mais na raiz e a cópia arquivada existe.
+- A CI do commit `0f0c2b8b7b802ac573b528250885998114fcacf6` está em execução; ainda não há conclusão para registrar.
 - Não mover diretórios Java/React sem mapear Maven, Vite, Docker, deploy e workflows.
 
 ### 2. Rotina Mágica
@@ -88,6 +88,13 @@ A reorganização física permanece em **0%** até que mudanças reais de estrut
 - Não apagar arquivos de dados, backups ou artefatos antes de verificar uso e retenção.
 - Não alterar visibilidade, renomear, mesclar ou arquivar repositórios sem aprovação explícita.
 - Não publicar dados pessoais, dados de crianças, credenciais ou material interno.
+
+## Atualização de execução — 2026-12-09
+
+- Primeira limpeza estrutural aplicada em `kovian-fitness`: README legado arquivado e duplicata removida da raiz.
+- Commit de arquivamento: `25f421a096a224a17da96691e399afcaa5d02622`.
+- Commit de remoção da duplicata: `8ac776551f89b1a498a2404ee4ad3bbdd9f53660`.
+- CI do Fitness: [run 48219262073](https://github.com/kovacsruan-stack/kovian-fitness/actions/runs/48219262073), em execução no momento desta revisão. Não contabilizar como aprovado até conclusão.
 
 ## Limites desta auditoria
 
