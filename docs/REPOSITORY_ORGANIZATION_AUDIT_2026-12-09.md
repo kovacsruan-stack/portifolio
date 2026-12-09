@@ -5,7 +5,8 @@
 ## Resumo executivo
 
 - 13 repositórios inventariados; todas as árvores retornaram completas, sem truncamento.
-- 4.561 arquivos e 963 diretórios versionados no conjunto.
+- 4.561 arquivos, 963 diretórios e 527 documentos em docs/ versionados no conjunto.
+- 84 grupos de blobs idênticos foram identificados em seis repositórios; seis arquivos temporários/relatórios redundantes já foram removidos com validação.
 - Os 13 repositórios possuem três READMEs de entrada (principal, PT-BR e EN).
 - Todos possuem índice documental em docs/README.md.
 - Nove repositórios receberam AGENTS.md específico nesta etapa; os outros quatro já tinham instruções.
