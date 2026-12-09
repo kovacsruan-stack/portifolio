@@ -19,7 +19,7 @@ Os workflows `secure-history-rewrite.yml` foram mantidos separados, pois já exi
 
 ### KOVIAN
 
-[PR #68](https://github.com/kovacsruan-stack/kovian/pull/68) propõe:
+[PR #68](https://github.com/kovacsruan-stack/kovian/pull/68) foi mesclada em `main` após validação integral do CI. A alteração:
 
 - Isolar o grupo de concorrência do workflow de validação para que ele não cancele o CI principal.
 - Disparar validações quando `packages/`, `contracts/` ou `products/` forem alterados.
@@ -35,10 +35,10 @@ Os workflows `secure-history-rewrite.yml` foram mantidos separados, pois já exi
 - Build/typecheck web: sucesso.
 - Testes do pacote de domínio compartilhado: sucesso.
 - Contratos e testes Python: sucesso.
-- Container web: build passou. Container API: a primeira tentativa recebeu HTTP 429 do Maven Central ao baixar o parent POM; o job falhou por rate limit externo, não por erro de compilação. A execução do job falho foi solicitada novamente e ainda precisa ser confirmada.
-- Maven API: sucesso após provisionar PostgreSQL 16 efêmero e papéis Supabase sem login (`anon`, `authenticated`) exclusivos do container de CI.
+- Containers web/API: sucesso após nova execução do job Docker. A primeira tentativa recebeu HTTP 429 do Maven Central; a segunda terminou com sucesso.
+- Maven API + PostgreSQL 16: sucesso; migrations aplicadas e 191 testes executados sem falhas.
 
-**Não mesclar a PR até o job Maven concluir com sucesso.**
+Resultado final: todos os jobs do workflow `Kovian Application CI`, além de control plane, platform validation, governance e secret scan, passaram no commit aprovado. O merge foi feito sem deploy de produção.
 
 ## Pendências abertas com evidência
 
