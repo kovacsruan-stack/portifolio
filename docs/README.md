@@ -8,6 +8,7 @@ Este diretório reúne a documentação de apresentação profissional, arquitet
 - [Catálogo de repositórios](REPOSITORY_CATALOG.md) — papel e relação entre os repositórios da conta.
 - [Auditoria de organização atual](REPOSITORY_ORGANIZATION_AUDIT_2026-12-09.md) — inventário, duplicatas e plano de limpeza.
 - [Auditoria de exposição de segredos](SECRET_EXPOSURE_AUDIT_2026-12-09.md) — varredura da branch atual, correções em exemplos de ambiente e riscos residuais.
+- [Status de remediação da auditoria GitHub](REMEDIATION_STATUS_2026-12-09.md) — PRs aplicados, validações de CI, pendências com evidência e gates de segurança.
 - [Padrão de estrutura](REPOSITORY_STRUCTURE_STANDARD.md) — convenções de pastas, documentação, arquivos gerados e deduplicação segura.
 - [Status dos projetos](PROJECT_STATUS.md) — estágio real de implementação e infraestrutura.
 - [Links de demonstração](DEMO_LINKS.md) — ambientes e demonstrações disponíveis.
