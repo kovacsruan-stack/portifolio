@@ -95,3 +95,7 @@ A inspeção dos consumidores permitiu classificar melhor alguns grupos:
 - **KOVIAN Google Studio — configs:** há entrypoint raiz e workspace `apps/web`; sem provar os diretórios de trabalho de todos os pipelines, manter as duas configurações.
 
 Os registros por repositório foram atualizados com esses achados. A limpeza física comprovada nesta rodada permanece limitada aos dois logos redundantes do KOVIAN, com CI aprovado.
+
+## Segunda limpeza física — Treinador Ruan Business
+
+`public/assets/ruan-hero-arms-crossed.png` e `public/assets/ruan-portrait.png` tinham o mesmo blob. Foram inspecionados os HTMLs públicos, CSS, JavaScript, páginas administrativas e páginas legais; nenhum consumidor para o nome `ruan-hero-arms-crossed.png` foi encontrado. O site usa outros assets para a área hero. Removido `public/assets/ruan-hero-arms-crossed.png`; mantido `public/assets/ruan-portrait.png` como cópia canônica disponível. Commit de remoção: `7ad4b3bfc70e52fb8bed3aa8101fa7f3afbb84df`. CI pós-remoção em andamento: [workflow CI](https://github.com/kovacsruan-stack/treinador-ruan-business/actions/runs/48314736202).
