@@ -39,6 +39,7 @@ Product requirements, architecture decisions, code review, technical validation,
 ## Portfolio documentation
 
 - [Repository catalog](./docs/REPOSITORY_CATALOG.en.md)
+- [Repository structure audit and reorganization progress](./docs/REORGANIZATION_AUDIT.md)
 
 - [Case studies](docs/CASE_STUDIES.md)
 - [Recruiter guide](docs/RECRUITER_GUIDE.md)
