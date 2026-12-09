@@ -17,8 +17,8 @@
 
 <p align="center">
   <a href="https://github.com/kovacsruan-stack">GitHub</a> •
-  <a href="https://github.com/kovacsruan-stack/kovi-ai">KOVI AI</a> •
-  <a href="https://github.com/kovacsruan-stack/kovian-fitness">KOVIAN Fitness</a> •
+  <a href="./projects/kovi-ai/README.md">KOVI AI</a> •
+  <a href="./projects/kovian-fitness/README.md">KOVIAN Fitness</a> •
   <a href="https://github.com/kovacsruan-stack/kovian-finance">KOVIAN Finance</a>
 </p>
 
@@ -57,6 +57,10 @@
 - [Status dos projetos](./docs/PROJECT_STATUS.md)
 - [Roadmap](./docs/ROADMAP.md)
 
+## Acesso aos projetos
+
+Alguns repositórios permanecem privados durante a revisão de segurança, privacidade e licenças. Enquanto isso, os estudos de caso e descrições técnicas publicados neste portfólio são a referência pública; não considere links para código privado como acesso público ao código-fonte.
+
 ## 👋 Sobre mim
 
 Sou **Ruan Kovacs**, estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e desenvolvedor em formação com foco em construir software real, com arquitetura, segurança, testes, observabilidade e integração entre sistemas.
@@ -92,7 +96,7 @@ Este repositório é o meu **índice profissional**: reúne os projetos que melh
 
 **KOVI AI** é a camada de inteligência do ecossistema KOVIAN.
 
-🔗 **Repositório:** https://github.com/kovacsruan-stack/kovi-ai
+🔗 **Repositório:** ./projects/kovi-ai/README.md
 
 ### O que o projeto demonstra
 
@@ -134,7 +138,7 @@ Fluxo:
 
 **KOVIAN Fitness** é o domínio de gestão fitness do ecossistema.
 
-🔗 **Repositório:** https://github.com/kovacsruan-stack/kovian-fitness
+🔗 **Repositório:** ./projects/kovian-fitness/README.md
 
 ### O que o projeto demonstra
 
