@@ -48,6 +48,7 @@
 
 ## 🧭 Navegação rápida
 
+- [Índice da documentação](./docs/README.md)
 - [Catálogo de repositórios](./docs/REPOSITORY_CATALOG.md)
 - [Auditoria estrutural e progresso da reorganização](./docs/REORGANIZATION_AUDIT.md)
 
