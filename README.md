@@ -57,6 +57,10 @@
 - [Status dos projetos](./docs/PROJECT_STATUS.md)
 - [Roadmap](./docs/ROADMAP.md)
 
+## Prontidão para publicação
+
+Consulte [docs/PUBLICATION_READINESS.md](docs/PUBLICATION_READINESS.md) para inventário, riscos identificados e critérios de liberação pública.
+
 ## Acesso aos projetos
 
 Alguns repositórios permanecem privados durante a revisão de segurança, privacidade e licenças. Enquanto isso, os estudos de caso e descrições técnicas publicados neste portfólio são a referência pública; não considere links para código privado como acesso público ao código-fonte.
