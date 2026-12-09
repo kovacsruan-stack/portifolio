@@ -181,3 +181,5 @@ Outros grupos permanecem preservados até comprovação de ausência de consumid
 ### Segunda limpeza física — Treinador Ruan Business
 
 Foi removido `public/assets/ruan-hero-arms-crossed.png`, duplicata binária de `public/assets/ruan-portrait.png`, após inspeção dos HTMLs públicos, CSS, JavaScript e páginas administrativas/legais sem encontrar consumidores para o caminho removido. A cópia canônica `ruan-portrait.png` foi mantida. O CI pós-remoção está em execução: [workflow CI](https://github.com/kovacsruan-stack/treinador-ruan-business/actions/runs/48314736202). O registro detalhado está em [DUPLICATE_CLEANUP.md](https://github.com/kovacsruan-stack/treinador-ruan-business/blob/main/docs/DUPLICATE_CLEANUP.md).
+
+**Status de CI do Treinador Ruan Business:** [run pós-remoção](https://github.com/kovacsruan-stack/treinador-ruan-business/actions/runs/48314736202) falhou no `format:check`, antes de lint/testes/build. O mesmo passo já falhava antes da alteração em [run 48304758146](https://github.com/kovacsruan-stack/treinador-ruan-business/actions/runs/48304758146); o bloqueio é preexistente. Não marcar a validação completa do repositório como aprovada.
