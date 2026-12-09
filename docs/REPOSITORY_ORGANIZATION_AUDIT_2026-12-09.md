@@ -169,3 +169,11 @@ A busca de código não retornou resultados e foi tratada como inconclusiva, nun
 ### Próxima etapa técnica
 
 Para avançar com remoções físicas, executar uma varredura local completa (ripgrep/AST para imports e referências textuais, inspeção de workflows/Docker/deploy e build/teste em ambiente de trabalho) nos seis repositórios. Após escolher o caminho canônico, atualizar referências, validar e remover somente os caminhos sem consumidores.
+
+### Limpeza física validada — KOVIAN
+
+A varredura de referências textuais em fontes React/TypeScript, CSS, entrypoints, service worker, manifest e READMEs não encontrou consumidores de `public/logo.jpg` ou `src/assets/kovian-logo.jpg`. Ambos tinham o mesmo blob de `public/kovian-logo.jpg`. Os dois caminhos redundantes foram removidos; o arquivo canônico permanece referenciado por `index.html` e `src/components/KovianLogo.tsx`.
+
+A validação pós-remoção foi concluída com sucesso no [workflow KOVIAN Platform Validation #1209](https://github.com/kovacsruan-stack/kovian/actions/runs/48314075234), incluindo contratos, instalação, build de produção e testes de regressão. Detalhes em [DUPLICATE_CLEANUP.md](https://github.com/kovacsruan-stack/kovian/blob/main/docs/DUPLICATE_CLEANUP.md).
+
+Outros grupos permanecem preservados até comprovação de ausência de consumidores, conforme o [registro consolidado](DUPLICATE_CLEANUP_REGISTER.md).
