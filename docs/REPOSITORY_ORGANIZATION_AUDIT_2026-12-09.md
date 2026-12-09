@@ -5,7 +5,7 @@
 ## Resumo executivo
 
 - 13 repositórios inventariados; todas as árvores retornaram completas, sem truncamento.
-- 5.940 arquivos e 878 diretórios versionados no conjunto.
+- 4.556 arquivos e 965 diretórios versionados no conjunto.
 - Os 13 repositórios possuem três READMEs de entrada (principal, PT-BR e EN).
 - Todos possuem índice documental em docs/README.md.
 - Nove repositórios receberam AGENTS.md específico nesta etapa; os outros quatro já tinham instruções.
