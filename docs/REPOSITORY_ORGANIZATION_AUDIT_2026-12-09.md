@@ -177,3 +177,7 @@ A varredura de referências textuais em fontes React/TypeScript, CSS, entrypoint
 A validação pós-remoção foi concluída com sucesso no [workflow KOVIAN Platform Validation #1209](https://github.com/kovacsruan-stack/kovian/actions/runs/48314075234), incluindo contratos, instalação, build de produção e testes de regressão. Detalhes em [DUPLICATE_CLEANUP.md](https://github.com/kovacsruan-stack/kovian/blob/main/docs/DUPLICATE_CLEANUP.md).
 
 Outros grupos permanecem preservados até comprovação de ausência de consumidores, conforme o [registro consolidado](DUPLICATE_CLEANUP_REGISTER.md).
+
+### Segunda limpeza física — Treinador Ruan Business
+
+Foi removido `public/assets/ruan-hero-arms-crossed.png`, duplicata binária de `public/assets/ruan-portrait.png`, após inspeção dos HTMLs públicos, CSS, JavaScript e páginas administrativas/legais sem encontrar consumidores para o caminho removido. A cópia canônica `ruan-portrait.png` foi mantida. O CI pós-remoção está em execução: [workflow CI](https://github.com/kovacsruan-stack/treinador-ruan-business/actions/runs/48314736202). O registro detalhado está em [DUPLICATE_CLEANUP.md](https://github.com/kovacsruan-stack/treinador-ruan-business/blob/main/docs/DUPLICATE_CLEANUP.md).
