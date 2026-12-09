@@ -15,7 +15,7 @@ Atualizado em 2026-12-09. Este registro separa duplicação binária de duplica�
 
 | Caminhos com conteúdo idêntico | Hash | Decisão |
 |---|---|---|
-| `public/kovian-logo.jpg`, `public/logo.jpg`, `src/assets/kovian-logo.jpg` | `3 caminhos / mesmo blob` | Preservar por enquanto. `index.html` e `src/components/KovianLogo.tsx` referenciam explicitamente `/kovian-logo.jpg`. O uso dos outros dois caminhos precisa de busca completa antes de remover. |
+| `public/kovian-logo.jpg`, `public/logo.jpg`, `src/assets/kovian-logo.jpg` | `3 caminhos / mesmo blob` | **Limpeza aplicada:** removidos `public/logo.jpg` e `src/assets/kovian-logo.jpg` após varredura de referências em código, estilos, entrypoints, service worker, manifest e READMEs. Mantido `public/kovian-logo.jpg`, referenciado por `index.html` e `src/components/KovianLogo.tsx`. CI pós-remoção ainda precisa ser conferido. |
 
 A pasta `apps/web/` contém `package.json` com scripts e dependências iguais aos da raiz, mas o entrypoint Vite observado está na raiz (`index.html`, `src/main.tsx`, `vite.config.ts`). Não apagar o pacote de `apps/web/` sem verificar CI, Docker, deploy e instruções operacionais.
 
@@ -78,3 +78,8 @@ Busca vazia em índice de código não comprova ausência de uso. Arquivos com h
 ## Alterações confirmadas
 
 - `kovian/.gitignore`: removida uma segunda ocorrência idêntica da regra `apps/web/.vite/`. A regra continua presente uma vez, portanto o comportamento de ignore não foi alterado.
+
+
+## Atualização de execução — KOVIAN
+
+Em 2026-12-09 foram removidos dois arquivos JPG duplicados e sem consumidores textuais identificados: `public/logo.jpg` e `src/assets/kovian-logo.jpg`. O arquivo canônico `public/kovian-logo.jpg` permanece e é referenciado pelo HTML e componente React. Commits de remoção: `e6fe082273b1a4c3a46fd74ca36df009da12724b` e `54e121c73d272518346888b85328e89fd170cb04`. O build/teste de CI deve ser consultado antes de marcar a limpeza como validada em runtime.
