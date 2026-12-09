@@ -14,8 +14,8 @@ My interests include backend and full-stack development, applied AI, data, and p
 
 | Project | Focus | Main technologies |
 |---|---|---|
-| [KOVI AI](https://github.com/kovacsruan-stack/kovi-ai) | AI orchestration, provider routing, tools, memory, and RAG | TypeScript, Node.js, PostgreSQL, pgvector |
-| [KOVIAN Fitness](https://github.com/kovacsruan-stack/kovian-fitness) | Fitness domain management and governed AI integration | Java 21, Spring Boot, PostgreSQL, Redis, React |
+| [KOVI AI](./projects/kovi-ai/README.md) | AI orchestration, provider routing, tools, memory, and RAG | TypeScript, Node.js, PostgreSQL, pgvector |
+| [KOVIAN Fitness](./projects/kovian-fitness/README.md) | Fitness domain management and governed AI integration | Java 21, Spring Boot, PostgreSQL, Redis, React |
 | [KOVIAN Finance](https://github.com/kovacsruan-stack/kovian-finance) | Personal finance workflows and financial domain modeling | Java 21, Spring Boot, PostgreSQL, Redis |
 | [KOVIAN](https://github.com/kovacsruan-stack/kovian) | White-label operations for service businesses | React, TypeScript, Vite |
 | [J.A.R.V.I.S.](https://github.com/kovacsruan-stack/jarvis) | Voice assistant, browser interface, and local tool bridge | Node.js, React, Vite, Three.js |
