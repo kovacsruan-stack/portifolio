@@ -51,6 +51,8 @@
 - [Índice da documentação](./docs/README.md)
 - [Catálogo de repositórios](./docs/REPOSITORY_CATALOG.md)
 - [Auditoria estrutural e progresso da reorganização](./docs/REORGANIZATION_AUDIT.md)
+- [Auditoria atual dos 13 repositórios](./docs/REPOSITORY_ORGANIZATION_AUDIT_2026-12-09.md)
+- [Padrão de estrutura e deduplicação](./docs/REPOSITORY_STRUCTURE_STANDARD.md)
 
 - [Projetos principais](#-projetos-principais)
 - [Como os projetos se conectam](#-como-os-projetos-se-conectam)
