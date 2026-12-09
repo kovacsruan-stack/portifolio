@@ -15,7 +15,7 @@ Atualizado em 2026-12-09. Este registro separa duplicação binária de duplica�
 
 | Caminhos com conteúdo idêntico | Hash | Decisão |
 |---|---|---|
-| `public/kovian-logo.jpg`, `public/logo.jpg`, `src/assets/kovian-logo.jpg` | `3 caminhos / mesmo blob` | **Limpeza aplicada:** removidos `public/logo.jpg` e `src/assets/kovian-logo.jpg` após varredura de referências em código, estilos, entrypoints, service worker, manifest e READMEs. Mantido `public/kovian-logo.jpg`, referenciado por `index.html` e `src/components/KovianLogo.tsx`. CI pós-remoção ainda precisa ser conferido. |
+| `public/kovian-logo.jpg`, `public/logo.jpg`, `src/assets/kovian-logo.jpg` | `3 caminhos / mesmo blob` | **Limpeza aplicada:** removidos `public/logo.jpg` e `src/assets/kovian-logo.jpg` após varredura de referências em código, estilos, entrypoints, service worker, manifest e READMEs. Mantido `public/kovian-logo.jpg`, referenciado por `index.html` e `src/components/KovianLogo.tsx`. CI pós-remoção aprovado: [KOVIAN Platform Validation #1209](https://github.com/kovacsruan-stack/kovian/actions/runs/48314075234) concluiu com sucesso, incluindo build de produção e testes. |
 
 A pasta `apps/web/` contém `package.json` com scripts e dependências iguais aos da raiz, mas o entrypoint Vite observado está na raiz (`index.html`, `src/main.tsx`, `vite.config.ts`). Não apagar o pacote de `apps/web/` sem verificar CI, Docker, deploy e instruções operacionais.
 
