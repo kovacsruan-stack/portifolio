@@ -14,7 +14,7 @@ Mapa central da conta @kovacsruan-stack. Cada produto deve ter um repositório c
 | [kovi-ai](https://github.com/kovacsruan-stack/kovi-ai) | Orquestração de IA, providers, tools, memória e RAG |
 | [kovian-fitness](https://github.com/kovacsruan-stack/kovian-fitness) | Gestão fitness, treinos, avaliações e progresso |
 | [kovian](https://github.com/kovacsruan-stack/kovian) | Plataforma operacional/white-label para negócios |
-| [kovian-google-studio](https://github.com/kovacsruan-stack/kovian-google-studio) | Snapshot anterior; candidato a arquivo histórico após confirmar deploys |
+| [kovian-google-studio](https://github.com/kovacsruan-stack/kovian-google-studio) | Workspace de especificações, contratos, registros e governança do ecossistema KOVIAN; separado da aplicação principal |
 
 Manter os três produtos principais separados por domínio e integrados por APIs/contratos explícitos.
 
@@ -30,15 +30,22 @@ Manter os três produtos principais separados por domínio e integrados por APIs
 |---|---|
 | [jarvis](https://github.com/kovacsruan-stack/jarvis) | Assistente local, automações e bridge de ferramentas |
 | [Treinador_Ruan_IA](https://github.com/kovacsruan-stack/Treinador_Ruan_IA) | Assistente de IA aplicado ao treinamento |
-| [tiktok-shop-app](https://github.com/kovacsruan-stack/tiktok-shop-app) | Aplicação/integrador de comércio social |
+| [tiktok-shop-app](https://github.com/kovacsruan-stack/tiktok-shop-app) | Achados em 1 Min — workspace de inteligência criativa e produção de conteúdo comercial assistida por IA |
 
 ## Protótipos e versões anteriores
 | Repositório | Relação e decisão |
 |---|---|
-| [projetos-google-studio](https://github.com/kovacsruan-stack/projetos-google-studio) | Implementação divergente da Rotina Mágica; confirmar versão implantada e usuários antes de arquivar |
+| [projetos-google-studio](https://github.com/kovacsruan-stack/projetos-google-studio) | Protótipo/etapa do Rotina Mágica originado no Google AI Studio; manter separado até comparar histórico, schema e deploy |
 | [kovian-google-studio](https://github.com/kovacsruan-stack/kovian-google-studio) | Snapshot menor contido em kovian; confirmar deploys e dependências antes de arquivar |
 
 Não renomear, mesclar ou arquivar apenas pela semelhança de nomes. Confirmar deploys, domínios, integrações, histórico, usuários e dependências.
+
+## Padrão de manutenção atual
+
+- Todos os 13 repositórios possuem README principal, versões PT-BR/EN, índice documental e instruções de agente.
+- Consulte a [auditoria atual de organização](REPOSITORY_ORGANIZATION_AUDIT_2026-12-09.md) para inventário, duplicatas e decisões de limpeza.
+- Consulte o [padrão de estrutura](REPOSITORY_STRUCTURE_STANDARD.md) antes de mover ou remover arquivos.
+- O arquivo AGENTS.md em cada repositório define comandos, limites e regras específicas daquele projeto.
 
 ## Convenções
 - Produtos: nomes em kebab-case.
