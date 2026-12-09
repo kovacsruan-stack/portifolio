@@ -83,3 +83,15 @@ Busca vazia em índice de código não comprova ausência de uso. Arquivos com h
 ## Atualização de execução — KOVIAN
 
 Em 2026-12-09 foram removidos dois arquivos JPG duplicados e sem consumidores textuais identificados: `public/logo.jpg` e `src/assets/kovian-logo.jpg`. O arquivo canônico `public/kovian-logo.jpg` permanece e é referenciado pelo HTML e componente React. Commits de remoção: `e6fe082273b1a4c3a46fd74ca36df009da12724b` e `54e121c73d272518346888b85328e89fd170cb04`. O build/teste de CI deve ser consultado antes de marcar a limpeza como validada em runtime.
+
+## Rastreamento técnico adicional — 2026-12-09
+
+A inspeção dos consumidores permitiu classificar melhor alguns grupos:
+
+- **KOVIAN Fitness — traduções:** `frontend/public/locales` é carregado pelo i18next HTTP backend em runtime; `frontend/src/locales` é lido por `frontend/src/test/locale-consistency.test.ts`. Ambos têm consumidores distintos. Preservar.
+- **KOVIAN Finance — ícones:** frontend e backend possuem entrypoints e pipelines de publicação distintos (Netlify/Vercel e Spring Boot). Preservar as cópias em seus contextos.
+- **KOVIAN Finance — bundles:** o HTML atual referencia `index-DAACrcoz.js`, não os dois bundles antigos idênticos. Mesmo assim, o service worker mantém cache runtime de recursos same-origin; preservar os bundles antigos até definir janela de expiração e compatibilidade offline.
+- **KOVI AI — distribuição:** `frontend/vite.config.ts` gera para `../public/app` fora de Vercel e `public/app/index.html` referencia `/app/assets`. A cópia paralela em `app/app` ainda pode servir a uma publicação anterior ou pipeline não mapeado. Preservar.
+- **KOVIAN Google Studio — configs:** há entrypoint raiz e workspace `apps/web`; sem provar os diretórios de trabalho de todos os pipelines, manter as duas configurações.
+
+Os registros por repositório foram atualizados com esses achados. A limpeza física comprovada nesta rodada permanece limitada aos dois logos redundantes do KOVIAN, com CI aprovado.
