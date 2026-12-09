@@ -5,7 +5,7 @@
 ## Resumo executivo
 
 - 13 repositórios inventariados; todas as árvores retornaram completas, sem truncamento.
-- 4.556 arquivos e 965 diretórios versionados no conjunto.
+- 4.561 arquivos e 963 diretórios versionados no conjunto.
 - Os 13 repositórios possuem três READMEs de entrada (principal, PT-BR e EN).
 - Todos possuem índice documental em docs/README.md.
 - Nove repositórios receberam AGENTS.md específico nesta etapa; os outros quatro já tinham instruções.
@@ -15,19 +15,19 @@
 
 | Repositório | Arquivos | Diretórios | Docs | Estrutura principal |
 |---|---:|---:|---:|---|
-| portifolio | 34 | 8 | 22 | docs/, projects/, .github/ |
+| portifolio | 37 | 8 | 24 | docs/, projects/, .github/ |
 | kovian-fitness | 1.771 | 314 | 79 | src/, backend/, frontend/, config/, docker/, scripts/ |
-| kovi-ai | 548 | 100 | 88 | app/, artifacts/, backend/, frontend/, src/, supabase/, tests/ |
+| kovi-ai | 545 | 100 | 88 | app/, artifacts/, backend/, frontend/, src/, supabase/, tests/ |
 | kovian-finance | 447 | 189 | 45 | backend/, frontend/, kovian-gestao/, src/, docs/ |
-| kovian | 438 | 100 | 76 | apps/, packages/, products/, runtime/, integrations/, contracts/, tests/ |
-| rotina-magica | 94 | 23 | 2 | src/, server/, public/, scripts/, data/, tts-kokoro/ |
-| treinador-ruan-business | 363 | 105 | 54 | src/, prisma/, public/, infra/, scripts/, test/ |
-| jarvis | 353 | 61 | 41 | core/, bridge/, desktop/, src/, test/, config/ |
+| kovian | 437 | 99 | 76 | apps/, packages/, products/, runtime/, integrations/, contracts/, tests/ |
+| rotina-magica | 94 | 22 | 2 | src/, server/, public/, scripts/, data/, tts-kokoro/ |
+| treinador-ruan-business | 364 | 105 | 54 | src/, prisma/, public/, infra/, scripts/, test/ |
+| jarvis | 354 | 61 | 41 | core/, bridge/, desktop/, src/, test/, config/ |
 | tiktok-shop-app | 239 | 18 | 36 | src/, server/, api/, public/, tests/, e2e/, scripts/ |
-| kovian-google-studio | 177 | 27 | 54 | apps/, products/, integrations/, contracts/, tests/, docs/ |
-| projetos-google-studio | 40 | 15 | 2 | src/, server/, db/, data/, .aistudio/ |
-| Treinador_Ruan_IA | 31 | 3 | 24 | Documentação e configuração mínima |
-| lili-personalizados | 21 | 2 | 2 | Site estático |
+| kovian-google-studio | 178 | 27 | 54 | apps/, products/, integrations/, contracts/, tests/, docs/ |
+| projetos-google-studio | 41 | 15 | 2 | src/, server/, db/, data/, .aistudio/ |
+| Treinador_Ruan_IA | 32 | 3 | 24 | Documentação e configuração mínima |
+| lili-personalizados | 22 | 2 | 2 | Site estático |
 
 ## Instruções adicionadas
 
@@ -66,6 +66,14 @@ A auditoria comparou hashes Git dos blobs. Hash idêntico prova conteúdo idênt
 Nenhum desses grupos foi apagado nesta etapa. As referências não puderam ser comprovadas de forma abrangente pela inspeção da árvore e busca disponível. Remover apenas por hash seria arriscado.
 
 A duplicidade histórica README.md/readme.md do KOVIAN Fitness já foi tratada anteriormente: o conteúdo legado foi preservado em docs/archive e a cópia em minúsculas foi removida da raiz.
+
+## Limpeza efetivamente aplicada — 2026-12-09
+
+- KOVI AI: removidos três relatórios de typecheck byte a byte idênticos; mantidos artifacts/typecheck-current.txt e artifacts/typecheck-pass7.txt como cópias canônicas. Busca por referências textuais aos nomes removidos não encontrou consumidores.
+- KOVIAN: removidas duas cópias temporárias de mídia em .aistudio/.../.tempmediaStorage, mantendo os assets públicos idênticos; adicionado padrão **/.tempmediaStorage/ ao .gitignore.
+- Rotina Mágica: removida uma cópia temporária de mídia em .aistudio/.../.tempmediaStorage, mantendo o asset público; adicionado padrão **/.tempmediaStorage/ ao .gitignore.
+- Total removido nesta etapa: seis arquivos duplicados. A árvore foi reconsultada após as alterações; os números do inventário acima refletem a árvore atual.
+- Os bundles de distribuição, traduções, configurações de workspace e imagens de marca ainda permanecem preservados porque seus consumidores não foram mapeados de forma suficiente.
 
 ## Decisões entre repositórios
 
