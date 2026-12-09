@@ -117,3 +117,30 @@ A duplicidade histórica README.md/readme.md do KOVIAN Fitness já foi tratada a
 - [Catálogo de repositórios](REPOSITORY_CATALOG.md)
 - [Índice geral](README.md)
 - [Instruções do portfólio](../AGENTS.md)
+
+## Segunda rodada — mapas estruturais e limpeza de configuração
+
+Em 2026-12-09 foram adicionados mapas de diretórios para cinco repositórios:
+
+- [KOVIAN](https://github.com/kovacsruan-stack/kovian/blob/main/docs/REPOSITORY_MAP.md)
+- [JARVIS](https://github.com/kovacsruan-stack/jarvis/blob/main/docs/REPOSITORY_MAP.md)
+- [Treinador Ruan Business](https://github.com/kovacsruan-stack/treinador-ruan-business/blob/main/docs/REPOSITORY_MAP.md)
+- [Rotina Mágica](https://github.com/kovacsruan-stack/rotina-magica/blob/main/docs/REPOSITORY_MAP.md)
+- [Projetos Google AI Studio](https://github.com/kovacsruan-stack/projetos-google-studio/blob/main/docs/REPOSITORY_MAP.md)
+
+Cada mapa descreve responsabilidades dos diretórios, pontos de entrada e riscos de movimentação. Os cinco índices `docs/README.md` foram atualizados para incluir os mapas.
+
+### Limpeza efetivamente aplicada
+
+- Em `kovian/.gitignore`, removida uma segunda ocorrência idêntica do bloco que ignorava `apps/web/.vite/`. A regra permanece uma vez; o comportamento de ignore não mudou.
+- Nenhum asset, bundle, diretório de AI Studio, migration, código-fonte ou relatório de QA foi removido. Os grupos restantes exigem rastreamento de consumidores antes da remoção.
+
+### Validação executada
+
+- Árvores Git recursivas dos cinco repositórios consultadas sem truncamento.
+- Links locais de `README.md`, `docs/README.md` e `docs/REPOSITORY_MAP.md` verificados nos cinco repositórios: **nenhum link local quebrado encontrado**.
+- Não foram executados testes, lint ou builds; esta rodada alterou documentação e uma regra redundante do `.gitignore`.
+
+### Próxima ação técnica
+
+A próxima limpeza deve ser feita com busca de referências por conteúdo/caminho em cada candidato, seguida de validação por aplicação. A busca textual do GitHub não retornou resultados para alguns nomes de assets; resultado vazio não é evidência de ausência de uso. Portanto, esses arquivos permanecem preservados.
