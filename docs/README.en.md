@@ -45,3 +45,7 @@ This directory contains the portfolio's professional presentation, architecture,
 
 - [Português (Brasil)](README.md)
 - [English](README.en.md)
+
+## Contributor and agent instructions
+
+Read the repository-specific [AGENTS.md](../AGENTS.md) before changing code, documentation, or infrastructure. It defines the project scope, validation commands, security boundaries, generated-file policy, and safe structural-change criteria.
