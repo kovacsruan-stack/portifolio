@@ -4,7 +4,7 @@
 
 Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) e desenvolvedor em formação, construindo projetos completos com foco em backend, full stack, inteligência artificial aplicada, dados, automação e qualidade de software.
 
-Meu foco é aprender construindo: problema → arquitetura → implementação → testes → observabilidade → evolução.
+Meu foco é aprender construindo: problema → arquitetura → implementação → testes → observabilidade → evolução. Utilizo Vibecoding (desenvolvimento assistido por IA) como apoio à exploração de soluções, implementação, refatoração, documentação e testes; requisitos, decisões técnicas, revisão e validação permanecem sob minha responsabilidade.
 
 ## 🚀 Projetos em destaque
 
@@ -50,3 +50,8 @@ Software developer in training focused on backend, full stack, applied AI, data,
 Building practical projects with Java/Spring Boot, TypeScript/React, PostgreSQL, Redis and Docker, with hands-on work in APIs, AI orchestration, RAG, testing, security and architecture.
 
 Open to internship and junior opportunities in backend, full stack, applied AI, data, automation and software engineering.
+
+
+## 🤖 Vibecoding / AI-assisted development
+
+Os projetos são desenvolvidos com apoio de ferramentas de IA. A IA auxilia o processo, mas não substitui revisão humana, testes, validação funcional ou análise de segurança. As decisões de arquitetura, os critérios de aceitação e a responsabilidade pelo código final permanecem sob condução humana.
