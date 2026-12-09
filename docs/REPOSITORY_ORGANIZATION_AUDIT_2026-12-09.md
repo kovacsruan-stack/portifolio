@@ -145,3 +145,27 @@ Cada mapa descreve responsabilidades dos diretórios, pontos de entrada e riscos
 ### Próxima ação técnica
 
 A próxima limpeza deve ser feita com busca de referências por conteúdo/caminho em cada candidato, seguida de validação por aplicação. A busca textual do GitHub não retornou resultados para alguns nomes de assets; resultado vazio não é evidência de ausência de uso. Portanto, esses arquivos permanecem preservados.
+
+## Terceira rodada — registro detalhado de duplicatas
+
+Em 2026-12-09 foram comparados os SHAs dos blobs das árvores recursivas de sete repositórios. Grupos idênticos foram encontrados em seis: `kovian`, `kovi-ai`, `kovian-finance`, `kovian-fitness`, `kovian-google-studio` e `treinador-ruan-business`. `rotina-magica` não apresentou grupo binário idêntico nesta comparação.
+
+Foram criados registros específicos de decisão nos seis repositórios:
+- [KOVIAN](https://github.com/kovacsruan-stack/kovian/blob/main/docs/DUPLICATE_CLEANUP.md)
+- [KOVI AI](https://github.com/kovacsruan-stack/kovi-ai/blob/main/docs/DUPLICATE_CLEANUP.md)
+- [KOVIAN Finance](https://github.com/kovacsruan-stack/kovian-finance/blob/main/docs/DUPLICATE_CLEANUP.md)
+- [KOVIAN Fitness](https://github.com/kovacsruan-stack/kovian-fitness/blob/main/docs/DUPLICATE_CLEANUP.md)
+- [KOVIAN Google Studio](https://github.com/kovacsruan-stack/kovian-google-studio/blob/main/docs/DUPLICATE_CLEANUP.md)
+- [Treinador Ruan Business](https://github.com/kovacsruan-stack/treinador-ruan-business/blob/main/docs/DUPLICATE_CLEANUP.md)
+
+O registro consolidado está em [DUPLICATE_CLEANUP_REGISTER.md](DUPLICATE_CLEANUP_REGISTER.md).
+
+### Decisão de remoção
+
+Nenhum arquivo binário foi apagado. As evidências atuais mostram duplicação de conteúdo, mas não demonstram ausência de consumidores. Exemplos: bundles do KOVI AI são gerados pelo Vite para `public/app`; logos e ícones são referenciados por HTML/React ou podem servir a manifests diferentes; locales do Fitness podem ser consumidos por caminhos de runtime distintos; manifests/configurações em workspaces podem ser necessários em pipelines independentes.
+
+A busca de código não retornou resultados e foi tratada como inconclusiva, nunca como prova de ausência de uso. A remoção de arquivos sem essa prova poderia quebrar builds ou deploys. A única limpeza aplicada continua sendo a remoção de uma regra repetida de `.gitignore` no KOVIAN, sem alteração funcional.
+
+### Próxima etapa técnica
+
+Para avançar com remoções físicas, executar uma varredura local completa (ripgrep/AST para imports e referências textuais, inspeção de workflows/Docker/deploy e build/teste em ambiente de trabalho) nos seis repositórios. Após escolher o caminho canônico, atualizar referências, validar e remover somente os caminhos sem consumidores.
