@@ -48,8 +48,9 @@
 
 ## 🧭 Navegação rápida
 
-- [Catálogo de repositórios](./docs/REPOSITORY_CATALOG.md
-- [Auditoria estrutural e progresso da reorganização](./docs/REORGANIZATION_AUDIT.md))
+- [Índice da documentação](./docs/README.md)
+- [Catálogo de repositórios](./docs/REPOSITORY_CATALOG.md)
+- [Auditoria estrutural e progresso da reorganização](./docs/REORGANIZATION_AUDIT.md)
 
 - [Projetos principais](#-projetos-principais)
 - [Como os projetos se conectam](#-como-os-projetos-se-conectam)
@@ -332,19 +333,22 @@ O KOVI AI explora:
 ```
 portifolio/
 ├── README.md
+├── README.pt-BR.md
+├── README.en.md
 ├── projects/
 │   ├── kovi-ai/
-│   │   └── README.md
 │   ├── kovian-fitness/
-│   │   └── README.md
 │   └── kovian-finance/
-│       └── README.md
 ├── docs/
+│   ├── README.md
+│   ├── README.en.md
+│   ├── CASE_STUDIES.md
 │   ├── ARCHITECTURE.md
-│   ├── SKILLS.md
-│   ├── SECURITY.md
-│   └── PROJECT_STATUS.md
-└── .gitignore
+│   ├── PROJECT_STATUS.md
+│   ├── REPOSITORY_CATALOG.md
+│   ├── PUBLICATION_CHECKLIST.md
+│   └── ...
+└── .github/
 ```
 
 Os repositórios originais continuam sendo a **fonte do código**. Este repositório funciona como uma camada profissional de apresentação, documentação e navegação.
