@@ -17,17 +17,17 @@ This document tracks the initial repository-structure and documentation review. 
 | Repository | Current visibility at initial inventory | Initial review notes | Publication gate |
 |---|---|---|---|
 | `tiktok-shop-app` | Private | Environment example found; review provider configuration and frontend/server secret boundaries. | Pending full audit |
-| `kovian-fitness` | Private | `src/main/resources/data-prod.sql` contains an email address and password hash. Remove/sanitize the real bootstrap identity, inspect history, and rotate credentials if they were ever active. | Blocked |
+| `kovian-fitness` | Private | `src/main/resources/data-prod.sql` contains a hard-coded administrator identity and password hash, introduced in a dedicated bootstrap commit. It is not referenced by the checked-in application YAML, Dockerfile, or workflows; treat it as a manually invoked Render bootstrap until confirmed otherwise. | Blocked |
 | `kovi-ai` | Private | Multiple environment examples; inspect provider keys, workspace isolation, tool authorization, and RAG data boundaries. | Pending full audit |
 | `kovian-finance` | Public | Environment examples found. Review migrations, fixtures, logs, financial data handling, and upstream MIT attribution. | Public; ongoing review |
 | `kovian` | Private | Backup scripts and operational backup tests found. Verify that backups are encrypted, excluded from Git, and contain no production data. | Pending full audit |
 | `portifolio` | Public | Portfolio and recruiter documentation available. Private project links should point to public case studies rather than imply public source access. | Public |
-| `rotina-magica` | Private | Product handles children's data. Review guardian authentication, family isolation, data retention/deletion, media, and history. | Blocked pending privacy review |
-| `projetos-google-studio` | Private | Appears related to Rotina Mágica. Compare code, history, and purpose before merging or archiving. | Pending comparison |
-| `kovian-google-studio` | Private | Appears related to KOVIAN. Compare code, history, and purpose before merging or archiving. | Pending comparison |
+| `rotina-magica` | Private | RLS is enabled on all 11 tables in the dedicated schema with service-role policies. Runtime tenant/family isolation, guardian authentication, retention/deletion, child media, and history still require validation. | Blocked pending privacy review |
+| `projetos-google-studio` | Private | Shares 32 paths with `rotina-magica`, but only 2 file blobs are identical; it appears to be a divergent implementation, not a simple duplicate. Confirm which version is active before consolidating. | Pending owner/deployment confirmation |
+| `kovian-google-studio` | Private | Its 202 tracked paths are all present in `kovian`, with 168 identical file blobs; `kovian` is the 536-path superset and is the stronger canonical candidate. Confirm deployments before archiving the snapshot. | Candidate legacy snapshot |
 | `Treinador_Ruan_IA` | Private | Review integration documentation, fixtures, and any student-related examples before publication. | Pending privacy review |
-| `treinador-ruan-business` | Private | Contains an explicitly internal legal/compliance draft. Do not publish without legal review and owner approval. Review contact, payment, webhook, and support data. | Blocked |
-| `jarvis` | Private | Local credential adapter references Windows Credential Manager and a shared environment file. Review bridge permissions, allowed tools, command execution, and network exposure. | Pending security review |
+| `treinador-ruan-business` | Private | Contains an explicitly internal legal/compliance draft and WhatsApp/student feedback images in public assets. Require legal review, documented image/testimonial authorization, and anonymization before publication. Credential vault uses AES-256-GCM with HKDF and tenant/context AAD. | Blocked |
+| `jarvis` | Private | Bridge defaults to loopback, validates Host/Origin, disables writes by default, and applies default-deny rules to external controllers. Still require full MCP inventory, command-execution tests, and audit/rollback verification. | Pending security review |
 | `lili-personalizados` | Private | Static site. Review approved business contact details, customer data, assets, image rights, and deployment configuration. | Pending final content review |
 
 ## Related repositories requiring comparison
@@ -67,3 +67,33 @@ A repository can be considered for public release only after:
 - the owner has reviewed the final public content.
 
 No repository visibility was changed as part of this initial documentation and inventory pass.
+
+
+## Audit update — 2026-12-08 (local date)
+
+### Findings verified in source and Git metadata
+
+- **KOVIAN Fitness — credential-bearing bootstrap:** `src/main/resources/data-prod.sql` contains a fixed administrator email and password hash. The file was introduced by commit `bba332d3bf212604e9d64ef40c4f78472ab3898b` (2026-09-16). The current `application.yaml`, Dockerfile, and inspected workflows do not reference `data-prod.sql`; it therefore appears to be a manually invoked Render database bootstrap, but external dashboard commands were not inspectable. Treat the hash as exposed, reset the associated account credential if it was ever active, and keep the repository private until the bootstrap is retired or replaced with a controlled provisioning process. Removing the file from the latest tree alone will not erase the historical commit.
+- **KOVIAN Fitness — CI regression:** two workflows on the prior head failed during Maven test compilation because test fixtures used obsolete constructors. The tests were updated in commit `25d5a56981d55c710250c0eb48590fdb13cabc48`; the two resulting workflow runs were still in progress at the time of this update. The OWASP dependency job also stopped at the same test compilation failure, so that run did not establish a clean dependency-vulnerability result.
+- **Rotina Mágica — children and family data:** the dedicated schema has 11 tables and all 11 have Row Level Security enabled. The visible policies are service-role policies. This is a sound server-side boundary, but it does not prove the production API's family scoping, privileged-key handling, guardian authorization, retention, deletion, or backup controls. Require runtime tests using anonymous/authenticated roles and cross-family access attempts.
+- **JARVIS — local agent boundary:** the bridge defaults to `127.0.0.1`, validates request Host and browser Origin, requires an explicit write-mode switch for writes, and applies default-deny rules to external controllers. Credentials are intended to be read from Windows Credential Manager/process memory rather than committed files. Full MCP server inventory, command policy tests, and local-network threat testing remain release gates.
+- **Treinador Ruan Business — private content:** the legal/compliance document is explicitly marked internal draft. The repository also contains WhatsApp/student-feedback images under public assets. Do not publish these until each person’s authorization is confirmed and identifying details are removed. The inspected credential vault uses AES-256-GCM, HKDF-derived keys, and tenant/context-bound additional authenticated data.
+- **TikTok Shop App — token storage:** provider credentials are encrypted server-side with AES-256-GCM and a server-only key. The frontend access token is stored in `localStorage`; review whether it is a long-lived bearer credential and prefer a short-lived token with an HttpOnly, Secure, SameSite cookie or equivalent hardened session design to reduce XSS token theft impact.
+- **KOVI AI and KOVIAN Finance — authentication baseline:** inspected auth modules use Argon2-backed password hashing and HS256 access tokens with a minimum 32-character JWT secret and a 30-minute lifetime. Rate limiting, account lifecycle, role assignment, tenant boundaries, and revocation still need broader endpoint-level testing.
+- **KOVIAN repository lineage:** `kovian-google-studio` is a strict subset of `kovian` by path: 202 paths are shared, and 168 file blobs are identical; `kovian` contains 536 paths. Treat `kovian` as the canonical candidate and the smaller repository as a historical snapshot, subject to deployment confirmation.
+- **Rotina Mágica repository lineage:** `projetos-google-studio` and `rotina-magica` share 32 paths but only 2 identical file blobs. They are divergent implementations; do not merge or archive until the active deployment and intended source of truth are confirmed.
+- **Lili Personalizados:** the static site includes WhatsApp references and contact-like strings. Automated pattern counts are not enough to distinguish real contact details from ordinary numeric content; manually approve the exact public phone, email, and image assets before making the source public.
+
+### Scope and confidence limits
+
+This is a targeted source review, not a complete secret-scanning certification. GitHub code search did not return an indexed result set for the private repository searches, so zero search results must not be interpreted as proof that all repositories are secret-free. The review covered selected sensitive files, complete recursive path inventories for the inspected repositories, selected commit metadata, and the KOVIAN Fitness CI logs. It did not execute every project locally, inspect every historical blob, enumerate external hosting dashboard commands, or validate every runtime deployment.
+
+### Remaining release work
+
+1. Retire or replace the KOVIAN Fitness hard-coded admin bootstrap; reset the account credential if active and plan a history cleanup before any public release.
+2. Complete a full secret scan over current trees and Git history for all 13 repositories; inspect binaries, screenshots, backups, generated data, and fixtures.
+3. Fix and confirm both KOVIAN Fitness workflows after commit `25d5a56`; investigate any new failures rather than treating the source patch as a passing build.
+4. Run each repository's documented type-check, test, build, dependency/license scan, and runtime smoke tests where supported.
+5. Review student/child data, WhatsApp images, consent evidence, contact details, and all legal/privacy content with the appropriate owner.
+6. Confirm the canonical repository and deployment for each related pair before merging, archiving, or renaming.
+7. Keep all 11 currently private repositories private until their individual release gates pass; do not change visibility as part of this audit.
