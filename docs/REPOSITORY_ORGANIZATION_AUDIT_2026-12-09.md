@@ -183,3 +183,42 @@ Outros grupos permanecem preservados até comprovação de ausência de consumid
 Foi removido `public/assets/ruan-hero-arms-crossed.png`, duplicata binária de `public/assets/ruan-portrait.png`, após inspeção dos HTMLs públicos, CSS, JavaScript e páginas administrativas/legais sem encontrar consumidores para o caminho removido. A cópia canônica `ruan-portrait.png` foi mantida. O CI pós-remoção está em execução: [workflow CI](https://github.com/kovacsruan-stack/treinador-ruan-business/actions/runs/48314736202). O registro detalhado está em [DUPLICATE_CLEANUP.md](https://github.com/kovacsruan-stack/treinador-ruan-business/blob/main/docs/DUPLICATE_CLEANUP.md).
 
 **Status de CI do Treinador Ruan Business:** [run pós-remoção](https://github.com/kovacsruan-stack/treinador-ruan-business/actions/runs/48314736202) falhou no `format:check`, antes de lint/testes/build. O mesmo passo já falhava antes da alteração em [run 48304758146](https://github.com/kovacsruan-stack/treinador-ruan-business/actions/runs/48304758146); o bloqueio é preexistente. Não marcar a validação completa do repositório como aprovada.
+
+
+## Quarta rodada — auditoria de artefatos, pipelines e qualidade de apresentação
+
+### Treinador Ruan Business — correção de formatação
+
+A inspeção dos logs identificou um único arquivo bloqueando o CI: `public/assets/site.js`. O Prettier apontou apenas esse arquivo; instalação, geração do Prisma Client, validação do schema e migrations PostgreSQL haviam passado.
+
+Foram aplicados dois commits de formatação no arquivo:
+- `d15ba1298dd28b5ae30c9ee9e979607d7f5316bd`
+- `f53ec40235959bec4f99d176da36feb57f9db4e3`
+
+O primeiro ajuste ainda não satisfez o Prettier. O segundo reorganizou a chamada do listener de FAQ; a validação completa do CI desse segundo commit deve ser consultada antes de marcar o repositório como aprovado. Nenhuma regra de qualidade foi desabilitada e nenhum teste foi removido.
+
+### Rotina Mágica — artefato do AI Studio
+
+O diretório `.aistudio/artifacts/brain/57def936-cc85-44f0-996e-51168a82a065/` contém um plano de implementação user-facing e seu arquivo de metadados. O plano registra requisitos de produto para loja da Lumi, cenários, efeitos sonoros e modelos de rotinas. Não é um cache descartável: é documentação de produto gerada no fluxo do AI Studio. Preservado.
+
+### Projetos Google Studio — mídia temporária
+
+O diretório `.aistudio/artifacts/brain/032d3e47-43df-4b54-abd3-c6ec3ffd4a6f/.tempmediaStorage/` contém três PNGs com nomes gerados automaticamente (aproximadamente 108–166 KB). A busca de código por cada nome não retornou referências textuais. Isso não comprova que as imagens não façam parte do estado recuperável do projeto no AI Studio. **Nenhum arquivo foi removido**; pendente inspeção visual e confirmação de que os artefatos podem ser regenerados sem perda.
+
+### KOVI AI — bundles e relatórios typecheck
+
+A configuração `frontend/vite.config.ts` define `outDir` como `../public/app` (ou `dist` no Vercel) e `emptyOutDir: false`. Os arquivos em `app/app/` e `public/app/assets/` incluem pares com SHA idêntico, indicando cópia de bundles, mas não foi comprovado qual processo mantém o diretório legado nem se clientes/hosts ainda o servem. Os relatórios `artifacts/typecheck-*.txt` têm conteúdos distintos e representam execuções históricas diferentes. **Todos permanecem preservados** até mapear hosts, caminhos de deploy, service workers e política de retenção.
+
+O README do KOVI AI declara que GitHub Actions não está habilitado para esse projeto e orienta QA local. Essa restrição foi respeitada; nenhuma workflow foi criada ou disparada no KOVI AI.
+
+### KOVIAN Google Studio — configurações raiz e workspace
+
+Os pares `package.json` / `apps/web/package.json` e `vite.config.ts` / `apps/web/vite.config.ts` são idênticos. O workflow `kovian-apps.yml` executa build e testes a partir de `apps/web`, enquanto outros workflows validam o control plane na raiz. O workflow de aplicações também inclui API e imagens Docker em diretórios separados. A existência de contextos raiz e workspace é, portanto, intencional/possivelmente necessária; não consolidar nem remover configurações sem confirmar o deploy de produção e os comandos locais documentados.
+
+### Decisões desta rodada
+
+- Nenhuma mídia temporária ou bundle gerado foi apagado.
+- Nenhum relatório histórico de typecheck foi apagado.
+- Nenhuma configuração de workspace foi consolidada.
+- Nenhum workflow foi adicionado ao KOVI AI.
+- A reescrita do histórico sensível continua inativa.
