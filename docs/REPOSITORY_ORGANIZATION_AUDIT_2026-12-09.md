@@ -222,3 +222,40 @@ Os pares `package.json` / `apps/web/package.json` e `vite.config.ts` / `apps/web
 - Nenhuma configuração de workspace foi consolidada.
 - Nenhum workflow foi adicionado ao KOVI AI.
 - A reescrita do histórico sensível continua inativa.
+
+
+## Quinta rodada — correção dos workflows e diagnóstico de CI
+
+### Workflows de reescrita de histórico
+
+Os três workflows de limpeza foram substituídos por versões YAML corrigidas e verificadas como workflows ativos no GitHub:
+- `kovian-fitness`: commit `a3d7a09e53ed871ea55ce644d80ae0e6a2085e19`
+- `projetos-google-studio`: commit `01a540aaf0f6e2ea0ec29ff4008111a88aee6672`
+- `portifolio`: commit `810b9c09b7b2677ddb0df4ad5970b19c94e568d5`
+
+A inspeção confirmou `workflow_dispatch` como único gatilho, sem `push`, uma única etapa de upload de backup e publicação de refs com `--atomic` e `--force-with-lease`. Os workflows permanecem manuais, com `execute=false` por padrão e confirmação literal. **Nenhum workflow de reescrita foi executado; nenhuma ref foi reescrita.**
+
+### Treinador Ruan Business — status corrigido
+
+O workflow [CI run 48329332151](https://github.com/kovacsruan-stack/treinador-ruan-business/actions/runs/48329332151), após os dois commits de formatação, voltou a apontar exclusivamente `public/assets/site.js` no Prettier. A tentativa de ajuste manual não resolveu o arquivo inteiro. Não marcar como aprovado; a correção exige executar o Prettier real no arquivo completo e enviar o resultado, sem relaxar o gate.
+
+### KOVIAN Fitness — falhas reais de testes
+
+A análise dos logs do [CI run 48314472486](https://github.com/kovacsruan-stack/kovian-fitness/actions/runs/48314472486) mostrou que não se trata apenas de falha de infraestrutura. A suíte executou 452 testes e terminou com **3 falhas e 6 erros**. Há fixtures de teste que violam novas constraints de banco:
+- `ck_memberships_date_order`: fixture cria associação com término anterior ao início;
+- `ck_notification_read_consistency`: fixture marca notificação como lida sem preencher `read_at`;
+- `ck_payments_paid_at_consistency`: fixture de pagamento `PAID` não preenche `paid_at`.
+
+Também há falhas de expectativa/consulta em `MembershipRepositoryTest` e `TrainingSessionRepositoryTest`. O próximo passo é alinhar fixtures e consultas às invariantes de domínio, não remover constraints de produção. O job de segurança falhou e precisa de leitura de seu diagnóstico específico; o job de upload de diagnósticos também encontrou limite de armazenamento de artifacts do GitHub Actions. Não declarar CI aprovado.
+
+### KOVI AI, AI Studio e workspaces
+
+- KOVI AI mantém QA local conforme o próprio README; não adicionar Actions.
+- Plano de implementação do AI Studio em Rotina Mágica preservado.
+- Três imagens temporárias do AI Studio em Projetos Google Studio preservadas até revisão visual/regenerabilidade.
+- Bundles e relatórios typecheck do KOVI AI preservados até confirmar consumidores e política de retenção.
+- Configurações raiz e workspace do KOVIAN Google Studio preservadas; workflows demonstram contextos de validação distintos.
+
+### Resultado
+
+A rodada melhorou a segurança operacional dos workflows e tornou os bloqueios de CI mais específicos. Ainda há trabalho de qualidade de software pendente: Prettier no Business, testes de domínio no Fitness e diagnóstico de segurança/artifact storage. Não houve remoção de código, mídia, bundles ou relatórios nesta rodada.
