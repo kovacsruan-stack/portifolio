@@ -35,8 +35,8 @@ Os workflows `secure-history-rewrite.yml` foram mantidos separados, pois já exi
 - Build/typecheck web: sucesso.
 - Testes do pacote de domínio compartilhado: sucesso.
 - Contratos e testes Python: sucesso.
-- Build dos containers web/API: sucesso na última execução registrada.
-- Maven API: pendente de nova execução após a preparação dos papéis necessários para a migration Supabase V25.
+- Container web: build passou. Container API: a primeira tentativa recebeu HTTP 429 do Maven Central ao baixar o parent POM; o job falhou por rate limit externo, não por erro de compilação. A execução do job falho foi solicitada novamente e ainda precisa ser confirmada.
+- Maven API: sucesso após provisionar PostgreSQL 16 efêmero e papéis Supabase sem login (`anon`, `authenticated`) exclusivos do container de CI.
 
 **Não mesclar a PR até o job Maven concluir com sucesso.**
 
