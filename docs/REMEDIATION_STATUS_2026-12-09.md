@@ -49,6 +49,8 @@ Os workflows `secure-history-rewrite.yml` foram mantidos separados, pois já exi
 | Treinador Ruan Business | `public/assets/site.js` falha no Prettier; falta `.env.example` citado na documentação | [Issue #1](https://github.com/kovacsruan-stack/treinador-ruan-business/issues/1) |
 | JARVIS | `package-lock.json` não contém dependências transitivas exigidas por `npm ci` | [Issue #1](https://github.com/kovacsruan-stack/jarvis/issues/1) |
 | KOVIAN | Quatro ZIPs permanecem na árvore pública e precisam de quarentena, inspeção, rotação e limpeza histórica aprovada | [Issue #69](https://github.com/kovacsruan-stack/kovian/issues/69) |
+| KOVIAN | Os quatro snapshots importados ainda não têm validação independente de build/test na raiz | [Issue #70](https://github.com/kovacsruan-stack/kovian/issues/70) |
+| Portfólio | Branch protection e status checks obrigatórios ainda precisam ser confirmados manualmente | [Issue #3](https://github.com/kovacsruan-stack/portifolio/issues/3) |
 
 ## Arquivos ZIP públicos no KOVIAN
 
