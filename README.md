@@ -477,3 +477,7 @@ Aberto a oportunidades de **estágio e posições júnior**, especialmente em:
 <p align="center">
   <strong>Construindo software real enquanto evoluo como desenvolvedor.</strong>
 </p>
+
+## Instruções de desenvolvimento
+
+Antes de contribuir, leia o [AGENTS.md](AGENTS.md) e o [índice da documentação](docs/README.md). As instruções registram comandos de validação, limites de segurança e critérios para reorganizar arquivos sem quebrar o projeto.
