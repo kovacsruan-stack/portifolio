@@ -1,0 +1,37 @@
+name: Improvement proposal
+description: Suggest a focused improvement to the portfolio or its engineering documentation.
+title: "proposal: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Prefer proposals that improve clarity, reproducibility, accessibility, security, or evidence quality. Avoid including confidential information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What is unclear, missing, or unnecessarily difficult?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the smallest useful change.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Links, examples, screenshots with sensitive data removed, or references.
+    validations:
+      required: false
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Risks and trade-offs
+      description: Compatibility, maintenance, security, or accessibility considerations.
+    validations:
+      required: false
