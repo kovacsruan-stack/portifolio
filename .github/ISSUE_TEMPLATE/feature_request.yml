@@ -1,7 +1,6 @@
 name: Improvement proposal
 description: Suggest a focused improvement to the portfolio or its engineering documentation.
 title: "proposal: "
-labels: [enhancement]
 body:
   - type: markdown
     attributes:
