@@ -60,3 +60,8 @@ Antes de alterar código, documentação ou infraestrutura, leia as [instruçõe
 ## Arquivos da raiz
 
 - [Catálogo dos arquivos da raiz](ROOT_FILE_CATALOG.md) — finalidade dos arquivos de contribuição, segurança e apresentação.
+
+
+## Desenvolvimento assistido por IA
+
+- [Fluxo de engenharia e Vibecoding](ENGINEERING_WORKFLOW.md) — responsabilidades humanas, revisão, validação e evidências de maturidade.

@@ -1,61 +1,70 @@
-# Ruan Kovacs — Software Development Portfolio
+# Ruan Kovacs — Software Engineering Portfolio
 
-**AI • Full Stack • Backend • Data • Automation • APIs • QA • Software Architecture**
+**Systems Analysis and Development student · Software developer in training · Brazil**
 
-This repository is the professional index for my software projects, technical case studies, architecture decisions, and learning progress.
+[Versão em português](README.pt-BR.md) · [GitHub](https://github.com/kovacsruan-stack) · [LinkedIn](https://www.linkedin.com/in/kovacs-ruan) · [Resume](docs/Ruan_Kovacs_CV_Technology_English_2026.pdf)
 
-## About
+> Building digital products with a focus on backend, full-stack development, applied AI, data, automation, and software quality.
 
-I am a Systems Analysis and Development student focused on building software with clear domain boundaries, secure integrations, maintainable architecture, automated testing, and practical product outcomes.
+## At a glance
 
-My interests include backend and full-stack development, applied AI, data, and process automation.
+I am a Systems Analysis and Development student building practical experience through end-to-end software projects. My workflow covers problem understanding, requirements, architecture and contracts, implementation, testing, documentation, and risk review.
+
+I use **Vibecoding (AI-assisted software development)** transparently. AI tools support exploration, implementation, and documentation; scope, architectural decisions, review, validation, and accountability must remain under human supervision. See [Engineering workflow and Vibecoding](docs/ENGINEERING_WORKFLOW.md).
 
 ## Featured projects
 
-| Project | Focus | Main technologies |
-|---|---|---|
-| [KOVI AI](./projects/kovi-ai/README.md) | AI orchestration, provider routing, tools, memory, and RAG | TypeScript, Node.js, PostgreSQL, pgvector |
-| [KOVIAN Fitness](./projects/kovian-fitness/README.md) | Fitness domain management and governed AI integration | Java 21, Spring Boot, PostgreSQL, Redis, React |
-| [KOVIAN Finance](https://github.com/kovacsruan-stack/kovian-finance) | Personal finance workflows and financial domain modeling | Java 21, Spring Boot, PostgreSQL, Redis |
-| [KOVIAN](https://github.com/kovacsruan-stack/kovian) | White-label operations for service businesses | React, TypeScript, Vite |
-| [J.A.R.V.I.S.](https://github.com/kovacsruan-stack/jarvis) | Voice assistant, browser interface, and local tool bridge | Node.js, React, Vite, Three.js |
+| Project | Problem / focus | Main technologies | Evidence |
+|---|---|---|---|
+| **KOVI AI** | LLM orchestration, tools, memory, and RAG with security boundaries | TypeScript, Node.js, PostgreSQL, pgvector | [Technical overview](projects/kovi-ai/README.md) · [Repository](https://github.com/kovacsruan-stack/kovi-ai) |
+| **KOVIAN Fitness** | Fitness management with domain ownership and governed AI integration | Java, Spring Boot, React, PostgreSQL, Redis | [Technical overview](projects/kovian-fitness/README.md) · [Repository](https://github.com/kovacsruan-stack/kovian-fitness) |
+| **KOVIAN Finance** | Financial domain modeling, transactional integrity, and traceability | Java, Spring Boot, PostgreSQL, Flyway | [Repository](https://github.com/kovacsruan-stack/kovian-finance) |
+| **KOVIAN** | Business operations platform and multi-tenant architecture | TypeScript, React, PostgreSQL, Supabase | [Repository](https://github.com/kovacsruan-stack/kovian) |
+| **JARVIS** | Local assistant, automation, and governed tool execution | Python, Node.js, Electron, React | [Repository](https://github.com/kovacsruan-stack/jarvis) |
+| **Rotina Mágica** | Family routine application with child-privacy considerations | React, TypeScript, Supabase | [Repository](https://github.com/kovacsruan-stack/rotina-magica) |
 
-Some repositories may remain private while security, privacy, licensing, and documentation reviews are in progress. Where source code is private, the portfolio should provide a sanitized case study instead of implying public source availability.
+**Project status matters:** source code does not automatically mean a product is deployed or production-ready. Review [project status and limitations](docs/PROJECT_STATUS.md) and each repository's documentation. Some repositories may remain private during security, privacy, and licensing reviews; in those cases, published case studies are the available public evidence.
 
-## Engineering practices
+## Skills in development
 
-- SOLID, Clean Code, and clear separation of responsibilities.
-- Secure-by-default configuration and least privilege.
-- Explicit API contracts and domain ownership.
-- Automated tests, linting, builds, and browser QA.
-- Documentation of implementation status, limitations, and operational prerequisites.
+| Area | Tools and concepts |
+|---|---|
+| Backend | Java, Spring Boot, Node.js, TypeScript, REST APIs |
+| Frontend | React, TypeScript, Vite, responsive interfaces |
+| Data | SQL, PostgreSQL, data modeling, migrations, Redis |
+| Applied AI | LLMs, provider routing, RAG, embeddings, tool calling |
+| Engineering | SOLID, Clean Architecture, contracts, domain integration |
+| Quality | unit and integration tests, lint, builds, Playwright, CI |
+| Security | authentication, authorization, validation, secret management, data isolation |
+| Infrastructure | Git, GitHub Actions, Docker, Vercel, Railway |
 
-## AI-assisted development (Vibecoding)
+## Engineering evidence
 
-These projects are developed using **Vibecoding**, an AI-assisted software development approach. AI tools are used to support solution exploration, implementation, refactoring, documentation, and testing.
+- [Case studies](docs/CASE_STUDIES.md) — problem, decisions, approach, and technical outcomes.
+- [Recruiter guide](docs/RECRUITER_GUIDE.md) — a guided review of the projects.
+- [Project status](docs/PROJECT_STATUS.md) — implementation versus deployment.
+- [Architecture](docs/ARCHITECTURE.md) — domains and integration overview.
+- [Engineering workflow and Vibecoding](docs/ENGINEERING_WORKFLOW.md) — responsible AI use, review, and validation.
+- [Repository catalog](docs/REPOSITORY_CATALOG.en.md) — ecosystem map.
+- [Demo links](docs/DEMO_LINKS.md) — known URLs, with availability caveats.
+- [Security](docs/SECURITY.md) — publication and data-protection principles.
 
-Product requirements, architecture decisions, code review, technical validation, and accountability for the final result remain under human direction. AI assistance does not replace tests, security review, or functional validation.
+## How I approach delivery
 
-## Portfolio documentation
+**Problem → requirements → architecture/contracts → implementation → tests → security review → documentation → feedback.**
 
-- [Documentation index](./docs/README.en.md)
-- [Repository catalog](./docs/REPOSITORY_CATALOG.en.md)
-- [Current organization audit](./docs/REPOSITORY_ORGANIZATION_AUDIT_2026-12-09.md)
-- [Repository structure standard](./docs/REPOSITORY_STRUCTURE_STANDARD.md)
-- [Repository structure audit and reorganization progress](./docs/REORGANIZATION_AUDIT.md)
+A feature is not considered complete merely because code was generated or compiled. Evidence should be labeled accurately: implemented, locally tested, integration-validated, deployed, or production-ready.
 
-- [Case studies](docs/CASE_STUDIES.md)
-- [Recruiter guide](docs/RECRUITER_GUIDE.md)
-- [Project status](docs/PROJECT_STATUS.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [Security](docs/SECURITY.md)
-- [Roadmap](docs/ROADMAP.md)
+## Opportunities
 
-## Contact
+I am interested in **internship and junior opportunities** in backend development, full-stack engineering, applied AI, data, automation, and QA. I value teams that encourage learning, code review, collaboration, and sound engineering practices.
 
-- GitHub: [kovacsruan-stack](https://github.com/kovacsruan-stack)
-- LinkedIn: [Ruan Kovacs](https://www.linkedin.com/in/kovacs-ruan)
+- [LinkedIn](https://www.linkedin.com/in/kovacs-ruan)
+- [GitHub](https://github.com/kovacsruan-stack)
+- [Resume (PDF)](docs/Ruan_Kovacs_CV_Technology_English_2026.pdf)
 
 ---
 
-*Project descriptions reflect repository documentation and should not be interpreted as a claim that every feature is production-ready. Check each project's status and validation notes.*
+*This portfolio is a work in progress. Read project descriptions together with their status, limitations, and supporting evidence.*
+
+**English** · [Português (Brasil)](README.pt-BR.md)

@@ -54,3 +54,8 @@ Read the repository-specific [AGENTS.md](../AGENTS.md) before changing code, doc
 ## Root file catalog
 
 - [Root file catalog](ROOT_FILE_CATALOG.md) — purpose of repository root configuration, contribution, and security files.
+
+
+## AI-assisted engineering
+
+- [Engineering workflow and Vibecoding](ENGINEERING_WORKFLOW.md) — human responsibilities, review, validation, and maturity evidence.
