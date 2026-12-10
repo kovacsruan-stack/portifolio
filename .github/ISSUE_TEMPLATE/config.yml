@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability report
+    url: https://github.com/kovacsruan-stack/portifolio/blob/main/SECURITY.md
+    about: Do not report credentials, exploitable details, or personal data in public issues. Follow the private reporting guidance in SECURITY.md.
+  - name: Portfolio documentation
+    url: https://github.com/kovacsruan-stack/portifolio/tree/main/docs
+    about: Review the project status, evidence standard, and contribution guidance before opening an issue.
