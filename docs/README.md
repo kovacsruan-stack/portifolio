@@ -61,3 +61,7 @@ Este diretório reúne a documentação de apresentação profissional, arquitet
 - Não publicar credenciais, dados pessoais, dumps, bancos reais ou material interno.
 - O uso de Vibecoding deve ser transparente, com revisão humana e validação técnica.
 - Antes de mover ou renomear documentos, atualizar links e verificar os caminhos.
+
+## Perfil público do GitHub
+
+- [Configuração do perfil](GITHUB_PROFILE_SETUP.md) — criação do repositório especial, ordem de projetos fixados e critérios de publicação.
