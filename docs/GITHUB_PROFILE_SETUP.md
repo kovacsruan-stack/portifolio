@@ -6,7 +6,7 @@ O perfil do GitHub usa um repositório especial cujo nome precisa ser idêntico 
 
 `kovacsruan-stack/kovacsruan-stack`
 
-A consulta realizada em 10/12/2026 retornou que esse repositório ainda não existe. A integração disponível nesta sessão permite editar repositórios existentes, mas não oferece criação de repositório. Por isso, o conteúdo pronto está mantido em `GITHUB_PROFILE_README.md` e `GITHUB_PROFILE_README.en.md`.
+A consulta realizada em 2026-12-09 retornou que esse repositório ainda não existe. A integração disponível nesta sessão permite editar repositórios existentes, mas não oferece criação de repositório. Por isso, o conteúdo pronto está mantido em `GITHUB_PROFILE_README.md` e `GITHUB_PROFILE_README.en.md`.
 
 ## Publicação manual
 
