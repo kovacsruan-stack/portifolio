@@ -4,43 +4,45 @@
 
 Systems Analysis and Development student building practical projects focused on backend, full-stack engineering, applied AI, data, automation, and software quality.
 
-My learning approach is hands-on: problem → architecture → implementation → tests → observability → iteration.
+My learning approach is hands-on: problem → architecture → implementation → tests → documentation → iteration. I use **Vibecoding (AI-assisted development)** to support research, implementation, refactoring, and documentation. Requirements, architecture decisions, code review, validation, and accountability for the final code remain under my direction.
 
-## Featured projects
+## 🚀 Featured projects
 
 | Project | Focus |
 |---|---|
-| KOVI AI | AI, RAG, tool calling, provider routing, security, and orchestration |
-| KOVIAN Fitness | Java, Spring Boot, React, PostgreSQL, Redis, REST, and events |
-| KOVIAN Finance | Java, JPA, PostgreSQL, idempotency, audit, and outbox patterns |
-| Portfolio | Documentation, case studies, architecture, and professional evidence |
+| 🧠 [KOVI AI](https://github.com/kovacsruan-stack/kovi-ai) | LLM orchestration, RAG, tools, providers, and security |
+| 🏋️ [KOVIAN Fitness](https://github.com/kovacsruan-stack/kovian-fitness) | Java, Spring Boot, React, PostgreSQL, Redis, and APIs |
+| 💰 [KOVIAN Finance](https://github.com/kovacsruan-stack/kovian-finance) | Financial domain, idempotency, audit, and outbox |
+| 🧩 [KOVIAN](https://github.com/kovacsruan-stack/kovian) | Multi-tenant platform, contracts, and governance |
+| 🤖 [JARVIS](https://github.com/kovacsruan-stack/jarvis) | Local assistant, bridge, voice, and MCP tools |
+| 📚 [Portfolio](https://github.com/kovacsruan-stack/portifolio) | Case studies, architecture, evidence, and résumé |
 
-## Stack
+## 🛠️ Stack
 
-**Backend:** Java 21, Spring Boot, Node.js, TypeScript, REST, OpenAPI
+**Backend:** Java, Spring Boot, Node.js, TypeScript, REST, OpenAPI
 
-**Frontend:** React, TypeScript, Vite, SPA, PWA
+**Frontend:** React, TypeScript, Vite
 
 **Data:** PostgreSQL, SQL, JPA, Flyway, Redis, pgvector
 
 **AI:** LLM orchestration, RAG, embeddings, tool calling, provider routing
 
-**Quality:** JUnit, Vitest, Playwright, lint, CI, smoke tests
+**Quality:** unit and integration tests, Playwright, lint, CI
 
 **Infrastructure:** Docker, GitHub Actions, Railway, Vercel
 
-## Engineering interests
+## 🔐 Engineering interests
 
-Authentication, authorization, RBAC, least privilege, workspace isolation, APIs, idempotency, audit logging, observability, modular architecture, and AI security.
+Authentication, authorization, RBAC, least privilege, data isolation, APIs, idempotency, audit logging, observability, modular architecture, and AI security.
 
-## Vibecoding / AI-assisted development
+## 💼 Opportunities
 
-I use Vibecoding as an AI-assisted development approach. AI tools help explore solutions, implement changes, refactor, document, and test. Requirements, architecture decisions, code review, technical validation, and accountability for the final code remain under my direction. AI assistance does not replace testing, security review, or functional validation.
-
-## Opportunities
-
-Open to internship and junior roles in backend, full-stack development, software engineering, applied AI, data/analytics, automation, and QA.
+Open to internship and junior roles in backend, full-stack development, software engineering, applied AI, data, automation, and QA.
 
 ## Portfolio
 
-https://github.com/kovacsruan-stack/portifolio
+[Explore case studies, project status, and résumé](https://github.com/kovacsruan-stack/portifolio)
+
+---
+
+I use Vibecoding transparently. AI tools support development, but human review, testing, security validation, and accountability are not delegated to the model.
