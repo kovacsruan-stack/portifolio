@@ -18,6 +18,11 @@
 5. Reexecutar os workflows no SHA final e registrar o resultado.
 6. Não mesclar PRs de documentação enquanto os checks obrigatórios aplicáveis estiverem falhando.
 
+## Higiene da configuração GitHub
+
+- Em 2026-12-09, a configuração do Dependabot foi ajustada para remover referências às labels `dependencies` e `ci`, que não existiam no repositório e geravam avisos nos PRs automáticos.
+- Os formulários de issue foram adicionados sem depender de labels preexistentes; relatos de vulnerabilidade são direcionados à política `SECURITY.md` e não devem ser publicados com segredos ou dados pessoais.
+
 ## Limites
 
 - Os logs acima foram obtidos em execuções de PR específicas.
