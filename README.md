@@ -48,6 +48,8 @@ Trabalho com **Vibecoding (desenvolvimento assistido por IA)** de forma transpar
 - [Catálogo de repositórios](docs/REPOSITORY_CATALOG.md) — mapa do ecossistema.
 - [Demonstrações](docs/DEMO_LINKS.md) — URLs conhecidas, com ressalvas de disponibilidade.
 - [Segurança](docs/SECURITY.md) — princípios de publicação e proteção de dados.
+- [Padrão de evidências](docs/PORTFOLIO_EVIDENCE_STANDARD.md) — níveis de maturidade e como comprovar afirmações.
+- [Matriz de revisão](docs/PORTFOLIO_REVIEW_MATRIX.md) — gates e próximas validações por projeto.
 
 ## Como avalio uma entrega
 
