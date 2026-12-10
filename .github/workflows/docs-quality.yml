@@ -5,12 +5,14 @@ on:
     paths:
       - "**/*.md"
       - "scripts/check_markdown_links.py"
+      - "scripts/check_portfolio_docs.py"
       - ".github/workflows/docs-quality.yml"
   push:
     branches: [main]
     paths:
       - "**/*.md"
       - "scripts/check_markdown_links.py"
+      - "scripts/check_portfolio_docs.py"
       - ".github/workflows/docs-quality.yml"
 
 permissions:
@@ -21,8 +23,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  markdown-links:
-    name: Validate local Markdown links
+  documentation:
+    name: Validate portfolio documentation
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -34,3 +36,5 @@ jobs:
           python-version: "3.12"
       - name: Check local Markdown links
         run: python scripts/check_markdown_links.py
+      - name: Check portfolio documentation contract
+        run: python scripts/check_portfolio_docs.py

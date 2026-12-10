@@ -7,14 +7,18 @@ This directory contains the portfolio's professional presentation, architecture,
 - [Case studies](CASE_STUDIES.md) — problems, decisions, implementation, and validation.
 - [Repository catalog](REPOSITORY_CATALOG.en.md) — roles and relationships across the GitHub repositories.
 - [Project status](PROJECT_STATUS.md) — actual implementation and infrastructure stages.
-- [Demo links](DEMO_LINKS.md) — available environments and demonstrations.
+- [Demo links](DEMO_LINKS.md) — known environments and demonstrations.
 - [Roadmap](ROADMAP.md) — planned evolution.
+- [Portfolio evidence standard](PORTFOLIO_EVIDENCE_STANDARD.md) — maturity levels, validation, and limits of engineering claims.
+- [Project review matrix](PORTFOLIO_REVIEW_MATRIX.md) — known gates and next validation steps.
 
 ## Architecture and engineering
 
 - [Portfolio architecture](ARCHITECTURE.md)
 - [Technical skills](SKILLS.md)
 - [Security](SECURITY.md)
+- [Engineering workflow and Vibecoding](ENGINEERING_WORKFLOW.md)
+- [Documentation quality](DOCUMENTATION_QUALITY.md)
 
 ## Career and presentation
 
@@ -32,35 +36,25 @@ This directory contains the portfolio's professional presentation, architecture,
 - [Publication checklist](PUBLICATION_CHECKLIST.md)
 - [Repository structure audit and reorganization progress](REORGANIZATION_AUDIT.md)
 - [Portfolio security policy](SECURITY.md)
+- [Root file catalog](ROOT_FILE_CATALOG.md)
+- [Duplicate cleanup register](DUPLICATE_CLEANUP_REGISTER.md)
+- [Repository map](REPOSITORY_MAP.md)
 
-## Conventions
-
-- Source code remains in its original repositories; this repository acts as a professional index and presentation layer.
-- Architecture and status documents must distinguish implemented, in-development, integrated, and deployed capabilities.
-- Never publish credentials, personal data, database dumps, real user databases, or internal material.
-- Vibecoding must be described transparently, including human review and technical validation.
-- Before moving or renaming documents, update internal links and verify paths on GitHub.
-
-## Languages
+## Languages and contribution
 
 - [Português (Brasil)](README.md)
 - [English](README.en.md)
+- [Agent and contributor instructions](../AGENTS.md)
+- [Contribution guide](../CONTRIBUTING.md)
 
-## Contributor and agent instructions
+## Maintenance principles
 
-Read the repository-specific [AGENTS.md](../AGENTS.md) before changing code, documentation, or infrastructure. It defines the project scope, validation commands, security boundaries, generated-file policy, and safe structural-change criteria.
+- Source code remains in its original repositories; this repository acts as a professional index and presentation layer.
+- Documents must distinguish planned, implemented, tested, integrated, and deployed capabilities.
+- Never publish credentials, personal data, database dumps, real user databases, or internal material.
+- Vibecoding must be transparent, including human review and technical validation.
+- Update and verify links before moving or renaming documents.
 
+## GitHub profile publication
 
-## Root file catalog
-
-- [Root file catalog](ROOT_FILE_CATALOG.md) — purpose of repository root configuration, contribution, and security files.
-
-
-## AI-assisted engineering
-
-- [Engineering workflow and Vibecoding](ENGINEERING_WORKFLOW.md) — human responsibilities, review, validation, and maturity evidence.
-
-
-## Documentation quality
-
-- [Documentation quality](DOCUMENTATION_QUALITY.md) — automated local-link checks and validation limitations.
+- [Profile setup guide](GITHUB_PROFILE_SETUP.md) — special repository setup, pinned project order, and publication criteria.
