@@ -1,6 +1,6 @@
 # Registro de falhas de CI e remediação
 
-**Atualizado em:** 2026-12-10. Registro baseado nos logs de GitHub Actions consultados nesta revisão. Os resultados se referem aos SHAs dos PRs citados, não necessariamente ao HEAD atual de cada repositório.
+**Atualizado em:** 2026-12-09. Registro baseado nos logs de GitHub Actions consultados nesta revisão. Os resultados se referem aos SHAs dos PRs citados, não necessariamente ao HEAD atual de cada repositório.
 
 | Projeto | Evidência observada | Causa identificada | Ação correta | Estado |
 |---|---|---|---|---|
