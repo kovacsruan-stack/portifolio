@@ -16,6 +16,8 @@ Este diretório reúne a documentação de apresentação profissional, arquitet
 - [Padrão de evidências](PORTFOLIO_EVIDENCE_STANDARD.md) — níveis de maturidade, validação e limites das afirmações.
 - [Matriz de revisão dos projetos](PORTFOLIO_REVIEW_MATRIX.md) — gates conhecidos e próximas validações por projeto.
 
+- [Registro de falhas de CI](CI_FAILURE_REGISTER.md) — causas identificadas nos logs e correções reproduzíveis.
+
 ## Arquitetura e engenharia
 
 - [Arquitetura do portfólio](ARCHITECTURE.md)
