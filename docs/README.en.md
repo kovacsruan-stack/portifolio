@@ -54,3 +54,7 @@ This directory contains the portfolio's professional presentation, architecture,
 - Never publish credentials, personal data, database dumps, real user databases, or internal material.
 - Vibecoding must be transparent, including human review and technical validation.
 - Update and verify links before moving or renaming documents.
+
+## GitHub profile publication
+
+- [Profile setup guide](GITHUB_PROFILE_SETUP.md) — special repository setup, pinned project order, and publication criteria.
