@@ -65,3 +65,8 @@ Antes de alterar código, documentação ou infraestrutura, leia as [instruçõe
 ## Desenvolvimento assistido por IA
 
 - [Fluxo de engenharia e Vibecoding](ENGINEERING_WORKFLOW.md) — responsabilidades humanas, revisão, validação e evidências de maturidade.
+
+
+## Qualidade documental
+
+- [Qualidade da documentação](DOCUMENTATION_QUALITY.md) — verificação automática de links locais e limitações do processo.

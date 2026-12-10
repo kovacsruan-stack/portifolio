@@ -59,3 +59,8 @@ Read the repository-specific [AGENTS.md](../AGENTS.md) before changing code, doc
 ## AI-assisted engineering
 
 - [Engineering workflow and Vibecoding](ENGINEERING_WORKFLOW.md) — human responsibilities, review, validation, and maturity evidence.
+
+
+## Documentation quality
+
+- [Documentation quality](DOCUMENTATION_QUALITY.md) — automated local-link checks and validation limitations.
