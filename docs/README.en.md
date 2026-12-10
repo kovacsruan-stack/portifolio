@@ -12,6 +12,8 @@ This directory contains the portfolio's professional presentation, architecture,
 - [Portfolio evidence standard](PORTFOLIO_EVIDENCE_STANDARD.md) — maturity levels, validation, and limits of engineering claims.
 - [Project review matrix](PORTFOLIO_REVIEW_MATRIX.md) — known gates and next validation steps.
 
+- [CI failure register](CI_FAILURE_REGISTER.md) — root causes from workflow logs and reproducible remediation.
+
 ## Architecture and engineering
 
 - [Portfolio architecture](ARCHITECTURE.md)
