@@ -48,6 +48,8 @@ I use **Vibecoding (AI-assisted software development)** transparently. AI tools 
 - [Repository catalog](docs/REPOSITORY_CATALOG.en.md) — ecosystem map.
 - [Demo links](docs/DEMO_LINKS.md) — known URLs, with availability caveats.
 - [Security](docs/SECURITY.md) — publication and data-protection principles.
+- [Evidence standard](docs/PORTFOLIO_EVIDENCE_STANDARD.md) — maturity levels and how to substantiate claims.
+- [Project review matrix](docs/PORTFOLIO_REVIEW_MATRIX.md) — known gates and next validation steps.
 
 ## How I approach delivery
 
